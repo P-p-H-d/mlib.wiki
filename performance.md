@@ -14,7 +14,7 @@ Type|Time|Size
 List  |1964 ms | n = 10000000
 Array | 2636 ms | n = 100000000
 rbtree(set) | 2800 ms | n = 1000000
-Dict| 2040 ms|n = 1000000
+Dict| 1760 ms|n = 1000000
 
 # CLANG++ STL 4.0:
 
