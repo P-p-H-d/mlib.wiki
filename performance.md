@@ -4,10 +4,13 @@ Type|M*LIB|G++ STL|KLIB|Size
 ----|-----|-------|----|----
 List  |1784 ms | 1960 ms | 2960 ms | n = 10000000
 Array | 324 ms | 1600 ms | 368 ms | n = 100000000
-Rbtree | 2720 ms | 2888 ms | 576 ms | n = 1000000
-Dict S| 860 ms | 1052 ms | 228 ms | n = 1000000
-Dict B| 2444 ms | 2908 ms | 3056 ms | n = 1000000
+Rbtree | 2720 ms | 2852 ms | 576 ms | n = 1000000
+Dict S| 860 ms | 1028 ms | 228 ms | n = 1000000
+Dict B| 2444 ms | 2816 ms | 3056 ms | n = 1000000
 
 G++: 6.1
 M*LIB: master
 KLIB: 325683f81164988acfc7a3014cf80d85efc39229
+
+Dict S: Dictionary with 8 bytes type.
+Dict B: Dictionary with 256 bytes type.
