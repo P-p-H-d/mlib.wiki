@@ -17,3 +17,5 @@ KLIB: 325683f81164988acfc7a3014cf80d85efc39229
 Dict S: Dictionary with 8 bytes type.
 
 Dict B: Dictionary with 256 bytes type.
+
+RBtree for KLIB means B-Tree
