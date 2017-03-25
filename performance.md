@@ -1,4 +1,6 @@
-(Best of 3 runs)
+Micro Benchmark (Best of 3 runs):
+---------------------------------
+
 
 Type|M*LIB|G++ STL|KLIB|Qt|Size
 ----|-----|-------|----|--|----
