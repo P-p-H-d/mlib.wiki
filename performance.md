@@ -8,7 +8,7 @@ List  |1828 ms | 2080 ms | 2912 ms | 1932 ms | 1616 ms | n = 10000000
 Array | 636 ms | 1912 ms | 612 ms | 3264 ms | 3224 ms | n = 100000000
 Rbtree | 2684 ms | 2840 ms | 596 ms | 2884 ms | 4968 ms | n = 1000000
 Dict S| 864 ms | 1036 ms | 300 ms | 880 ms | 760 ms | n = 1000000
-Dict B| 2440 ms | 2836 ms | 3084 ms | 2604 ms | 2084 ls | n = 1000000
+Dict B| 2440 ms | 2836 ms | 3084 ms | 2604 ms | 2084 ms | n = 1000000
 
 Versions used:
 
