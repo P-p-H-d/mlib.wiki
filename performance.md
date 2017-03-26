@@ -27,3 +27,4 @@ Notes:
 * RBtree bench for KLIB uses B-Tree
 * Qt5 doesn't have a container whish is a set offering total ordering. As such, it was QMap which was tested instead.
 * Glib uses its own memory allocator (gslice).
+* Exe Size means executable size in bytes.
