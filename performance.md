@@ -13,7 +13,7 @@ Dict B| 2440 ms | 2836 ms | 3084 ms | 2604 ms | 2084 ms | n = 1000000
 Versions used:
 
 * G++: 6.1
-* M\*LIB: b0b70c6e5d225ec3805ecf1359b77270db7db1ef
+* M\*LIB (m star lib): b0b70c6e5d225ec3805ecf1359b77270db7db1ef
 * KLIB: 325683f81164988acfc7a3014cf80d85efc39229
 * Qt 5.3.2
 * Glib: 2.42.1
