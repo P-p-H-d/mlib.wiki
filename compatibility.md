@@ -1,0 +1,11 @@
+
+compiler | support
+---------|--------
+Linux gcc 4.9 | ok
+Linux gcc 6.1 | ok
+Linux clang 3.5 | ok
+Linux clang 4.0 | ok
+Window mingw gcc | ok
+Windows MVCL | ko
+
+NOTE: Variadic macros are not properly supported by Microsoft Visual C++ compiler. See [here](https://docs.microsoft.com/en-us/cpp/visual-cpp-language-conformance#note_3)
