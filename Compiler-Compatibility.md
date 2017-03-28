@@ -8,4 +8,4 @@ Linux clang 4.0 | ok
 Window mingw gcc | ok
 Windows CL | ko
 
-NOTE: Variadic macros are not properly supported by Microsoft Visual C++ compiler. See [here](https://docs.microsoft.com/en-us/cpp/visual-cpp-language-conformance#note_3)
+NOTE: Variadic macros are not properly supported by Microsoft Visual C++ compiler. See [here](https://docs.microsoft.com/en-us/cpp/visual-cpp-language-conformance#note_3) or [here](http://stackoverflow.com/questions/5134523/msvc-doesnt-expand-va-args-correctly#5134656)
