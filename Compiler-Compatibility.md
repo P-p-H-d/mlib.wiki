@@ -1,3 +1,4 @@
+Any C99 compliant compiler should work. Here is the result of the test suite against different systems:
 
 compiler | support
 ---------|--------
