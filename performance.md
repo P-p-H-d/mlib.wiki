@@ -23,7 +23,7 @@ Versions used:
 Notes:
 
 * M\*LIB+: M\*LIB with mempool option activated (replacing malloc).
-* Dict S: Dictionary with 8 bytes type, whhereas Dict B: Dictionary with 256 bytes type.
+* Dict S: Dictionary with 8 bytes type, whereas Dict B: Dictionary with 256 bytes type.
 * RBtree bench for KLIB uses B-Tree
 * Qt5 doesn't have a container whish is a set offering total ordering. As such, it was QMap which was tested instead.
 * Glib uses its own memory allocator (gslice).
