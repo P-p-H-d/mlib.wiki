@@ -9,7 +9,8 @@ Linux clang 4.0 | ok
 Window mingw gcc | ok
 Windows MS CL | ko
 Linux Intel ICC 17 |ok
+Linux-tcc GIT|ko
 
 
-NOTE: Variadic macros are not properly supported by Microsoft Visual C++ compiler, resulting in huge incompatibility with M\*LIB. See [here](https://docs.microsoft.com/en-us/cpp/visual-cpp-language-conformance#note_3) or [here](http://stackoverflow.com/questions/5134523/msvc-doesnt-expand-va-args-correctly#5134656)
+NOTE 1: Variadic macros are not properly supported by Microsoft Visual C++ compiler, resulting in huge incompatibility with M\*LIB. See [here](https://docs.microsoft.com/en-us/cpp/visual-cpp-language-conformance#note_3) or [here](http://stackoverflow.com/questions/5134523/msvc-doesnt-expand-va-args-correctly#5134656)
 
