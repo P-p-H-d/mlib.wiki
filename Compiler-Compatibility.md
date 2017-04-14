@@ -24,7 +24,7 @@ NOTES:
 stdatomic
 ---------
 
-stdatomic.h is a new header introduced with the reversion C11 of the C standard. However it is not supported
+stdatomic.h is a new header introduced with the version C11 of the C standard. However it is not supported
 by the C++ standard (even in 2017) - for whatever reason -. 
 
 In general, the same compiler provides both the C variant and the C++ variant, so you could
