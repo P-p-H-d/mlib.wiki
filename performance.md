@@ -67,7 +67,7 @@ Code|Time
 classic C|1972ms
 M\*Lib|1972ms
 
-Both timings are ***identical***! However M\*Lib performs much more work how the data (the push\_back operator may realloc the data if needed). How is it possible?
+Both timings are ***identical***! However M\*Lib performs much more work with the data (the push\_back operator may realloc the data if needed). How is it possible?
 
 Let's deep into the generated code. For the classic version:
 
