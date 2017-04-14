@@ -28,3 +28,88 @@ Notes:
 * Qt5 doesn't have a container whish is a set offering total ordering. As such, it was QMap which was tested instead.
 * Glib uses its own memory allocator (gslice).
 * Exe Size means the compiled executable size in bytes.
+
+
+Code generation analysis:
+---------------------------------
+
+Let's compare two equivalent code. One with M\*Lib, the other one with standard classic array.
+The code is inspired by [this question](http://stackoverflow.com/questions/3664272/is-stdvector-so-much-slower-than-plain-arrays/3664349#3664349).
+
+The classic C version:
+
+      const int dimension = 999;
+      struct Pixel * pixels = malloc(sizeof(struct Pixel) * dimension * dimension);
+      for(int i = 0 ; i < dimension * dimension; ++i)
+        {
+          pixels[i].r = 255;
+          pixels[i].g = 0;
+          pixels[i].b = 0;
+        }
+      free(pixels);
+
+The equivalent M\*lib version:
+
+      const int dimension = 999;
+      array_pixel_t pixels;
+      array_pixel_init(pixels);
+      array_pixel_reserve(pixels, dimension * dimension);
+      for(int i = 0; i < dimension * dimension; ++i)
+        {
+          const struct Pixel p = { 255, 0, 0};
+          array_pixel_push_back (pixels, p);
+        }
+      array_pixel_clear(pixels);
+
+Let's compare the timings (gcc -O2 -march=native)
+
+Code|Time
+----|----
+classic C|1972ms
+M\*Lib|1972ms
+
+Both timings are ***identical***! However M\*Lib performs much more work how the data (the push\_back operator may realloc the data if needed). How is it possible?
+
+Let's deep into the generated code. For the classic version:
+
+	movl	$2994003, %edi
+	call	malloc
+	leaq	2994003(%rax), %rcx
+	movq	%rax, %rdx
+	.L18:
+	movb	$-1, (%rdx)
+	addq	$3, %rdx
+	movb	$0, -2(%rdx)
+	movb	$0, -1(%rdx)
+	cmpq	%rcx, %rdx
+	jne	.L18
+	movq	%rax, %rdi
+	call	free
+
+This is a fair and simple translation of the C code: the inner loop is simple and efficient. Now let's look for the M\_*lib version:
+
+	xorl	%edi, %edi
+	movl	$2994003, %esi
+	call	realloc
+	testq	%rax, %rax
+	je	.L2
+	xorl	%ecx, %ecx
+	.L3:
+	leaq	(%rcx,%rcx,2), %rdx
+	addq	$1, %rcx
+	addq	%rax, %rdx
+	je	.L4
+	movb	$-1, (%rdx)
+	movb	$0, 1(%rdx)
+	movb	$0, 2(%rdx)
+	.L4:
+	cmpq	$998001, %rcx
+	jne	.L3
+	movq	%rax, %rdi
+	call	free
+
+This is ***awesome***! Despite having ***a lot*** more of codes (due to the push_back operator checking that it doesn't have to realloc the array to be able to push the data), all this code have been ***optimized out*** by the compiler!
+
+The inner loop have been translated into a simple and efficient version. Not as simple as the pure array version, but simple enough to be at a point where CPU can execute both versions at similar speeds for x86-64 CPU!
+
+There is only one instruction I found suspicious: the je .L4 (I don't know what it is for. It seems like a nop operation in this context as %rdx can't be null).
