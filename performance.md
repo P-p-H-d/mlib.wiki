@@ -18,7 +18,6 @@ Versions used:
 * KLIB: 325683f81164988acfc7a3014cf80d85efc39229
 * Qt 5.3.2
 * Glib: 2.42.1
-* LIBDYNAMIC: 78e0362763af20ab6f9070c4a7dbcc4bd68ad29f
 
 Notes:
 
