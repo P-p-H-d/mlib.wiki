@@ -38,3 +38,8 @@ clang supports this keyword in C++ mode, so there is no problem with it using st
 I am sad by this state of growing incompatibility between C & C++.
 
 NOTE: GCC 4.9 STL has a bug in its atomic implementation which makes atomic_int incompatible with atomic_load. This is fixed in latter versions.
+
+C++ compatibility
+------------------
+
+M\*Lib shall be compatible with C++ compiler except the macro STRING\_CTE.
