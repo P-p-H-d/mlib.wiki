@@ -42,4 +42,4 @@ NOTE: GCC 4.9 STL has a bug in its atomic implementation which makes atomic_int 
 C++ compatibility
 ------------------
 
-M\*Lib shall be compatible with C++ compiler except the macro STRING\_CTE.
+M\*Lib shall be compatible with C++ compiler except the macro STRING\_CTE which uses C only construction.
