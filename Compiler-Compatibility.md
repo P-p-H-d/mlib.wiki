@@ -29,7 +29,9 @@ by the C++ standard (even in 2017) - for whatever reason -.
 
 In general, the same compiler provides both the C variant and the C++ variant, so you could
 expect that even in C++ mode, you should be able to use this header. Well, no. See [here](https://gcc.gnu.org/bugzilla/show_bug.cgi?id=60932). This is due to the C++ backend not supporting the _Atomic keyword!
-There is some alternative to do: using the C++ header "atomic" and uses the atomic_* types... which pretty much what they had to specify in the C++ standard! M\*lib has a new header "m-atomic.h" which does this, and as such is compatible with both C and C++.
+There is some alternative to do: using the C++ header "atomic" and uses the atomic_* types... which pretty much what they had to specify in the C++ standard! 
+
+M\*lib has a new header "m-atomic.h" which does this, and as such is compatible with both C and C++.
 
 clang supports this keyword in C++ mode, so there is no problem with it using stdatomic.
 
