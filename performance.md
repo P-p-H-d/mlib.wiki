@@ -3,12 +3,12 @@ Micro Benchmark (Best of 3 runs):
 
 Type      |  M\*LIB  | M\*LIB+  | G++ STL | KLIB    | Qt      | GLIB   |Size
 -----------|---------|---------|---------|---------|---------|---------|----
-**List**   |1840 ms  | 684 ms  | 1988 ms | 2912 ms | 1932 ms | 1616 ms | 10000000
-**Array**  | 592 ms  | 580 ms  | 1716 ms | 612 ms  | 3264 ms | 3224 ms | 100000000
-**Rbtree** | 2700 ms | 2364 ms | 2840 ms | 596 ms  | 2884 ms | 4968 ms | 1000000
-**Dict S** | 640 ms  | 492 ms  | 1036 ms | 300 ms  | 880 ms  | 760 ms  | 1000000
-**Dict B** | 2400 ms | 1792 ms | 2836 ms | 3084 ms | 2604 ms | 2084 ms | 1000000
-**Sort**   | 2868 ms | 2980 ms | 1440 ms | 1584 ms | 1564 ms | 3288 ms | 10000000
+**List**   |1840 ms  | 684 ms  | 1988 ms | 2912 ms | 1932 ms | 1616 ms | 1E7
+**Array**  | 592 ms  | 580 ms  | 1716 ms | 612 ms  | 3264 ms | 3224 ms | 1E8
+**Rbtree** | 2700 ms | 2364 ms | 2840 ms | 596 ms  | 2884 ms | 4968 ms | 1E6
+**Dict S** | 640 ms  | 492 ms  | 1036 ms | 300 ms  | 880 ms  | 760 ms  | 1E6
+**Dict B** | 2400 ms | 1792 ms | 2836 ms | 3084 ms | 2604 ms | 2084 ms | 1E6
+**Sort**   | 2868 ms | 2980 ms | 1440 ms | 1584 ms | 1564 ms | 3288 ms | 1E7
 **Exe Size** |15'384 | 16'760  | 25'088  | 23'800  | 28'912  | 12'992  | NA
 
 Versions used:
