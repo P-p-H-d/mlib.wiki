@@ -1,16 +1,38 @@
+Compiler support
+----------------
+
 Any C99 compliant compiler should work. Here is the result of the test suite against different systems:
 
 compiler | support
 ---------|--------
 Linux gcc 4.9 | ok
 Linux gcc 6.1 | ok
-Linux clang 3.5 | ok
+Linux clang 3.5 | ok*
 Linux clang 4.0 | ok
 Window mingw gcc | ok
-Windows MS CL | ko
+Windows MS CL | **ko**
 Linux Intel ICC 17 |ok
-Linux-tcc GIT|ko
+Linux-tcc GIT| **ko**
 
 
-NOTE 1: Variadic macros are not properly supported by Microsoft Visual C++ compiler, resulting in huge incompatibility with M\*LIB. See [here](https://docs.microsoft.com/en-us/cpp/visual-cpp-language-conformance#note_3) or [here](http://stackoverflow.com/questions/5134523/msvc-doesnt-expand-va-args-correctly#5134656)
-NOTE 2: clang 3.5 shall have a working stdatomic.h.
+NOTES: 
+
+* Variadic macros are not properly supported by Microsoft Visual C++ compiler, resulting in huge incompatibility with M\*LIB. See [here](https://docs.microsoft.com/en-us/cpp/visual-cpp-language-conformance#note_3) or [here](http://stackoverflow.com/questions/5134523/msvc-doesnt-expand-va-args-correctly#5134656)
+* Tcc has some bug in its preprocessor too. See [here](http://lists.nongnu.org/archive/html/tinycc-devel/2017-04/msg00004.html).
+* clang 3.5 shall have a working stdatomic.h.
+
+stdatomic
+---------
+
+stdatomic.h is a new header introduced with the reversion C11 of the C standard. However it is not supported
+by the C++ standard (even in 2017) - for whatever reason -. 
+
+In general, the same compiler provides both the C variant and the C++ variant, so you could
+expect that even in C++ mode, you should be able to use this header. Well, no. See [here](https://gcc.gnu.org/bugzilla/show_bug.cgi?id=60932). This is due to the C++ backend not supporting the _Atomic keyword!
+There is some alternative to do: using the C++ header "atomic" and uses the atomic_* types... which pretty much what they had to specify in the C++ standard! M\*lib has a new header "m-atomic.h" which does this, and as such is compatible with both C and C++.
+
+clang supports this keyword in C++ mode, so there is no problem with it using stdatomic.
+
+I am sad by this state of growing incompatibility between C & C++.
+
+NOTE: GCC 4.9 STL has a bug in its atomic implementation which makes atomic_int incompatible with atomic_load. This is fixed in latter versions.
