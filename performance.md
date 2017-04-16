@@ -10,7 +10,6 @@ Type      |  M\*LIB  | M\*LIB+  | G++ STL | KLIB    | Qt      | GLIB   |Size
 **Dict S C11** | 472 ms  | 328 ms  | NA | NA  | NA  | NA  | 1E6
 **Dict B** | 2400 ms | **1792 ms** | 2836 ms | 3084 ms | 2604 ms | 2084 ms | 1E6
 **Sort**   | 2868 ms | 2980 ms | **1440 ms** | 1584 ms | 1564 ms | 3288 ms | 1E7
-**Exe Size** |15'384 | 16'760  | 25'088  | 23'800  | 28'912  | **12'992**  | NA
 
 Versions used:
 
