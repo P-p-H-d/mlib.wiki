@@ -6,7 +6,8 @@ Type      |  M\*LIB  | M\*LIB+  | G++ STL | KLIB    | Qt      | GLIB   |Size
 **List**   |1840 ms  | **684 ms**  | 1988 ms | 2912 ms | 1932 ms | 1616 ms | 1E7
 **Array**  | 592 ms  | **580 ms**  | 1716 ms | 612 ms  | 3264 ms | 3224 ms | 1E8
 **Rbtree** | 2700 ms | 2364 ms | 2840 ms | **596 ms**  | 2884 ms | 4968 ms | 1E6
-**Dict S** | 640 ms  | 492 ms  | 1036 ms | **300 ms**  | 880 ms  | 760 ms  | 1E6
+**Dict S** | 640 ms  | 492 ms  | 1036 ms | **208 ms**  | 880 ms  | 760 ms  | 1E6
+**Dict S C11** | 472 ms  | 328 ms  | NA | NA  | NA  | NA  | 1E6
 **Dict B** | 2400 ms | **1792 ms** | 2836 ms | 3084 ms | 2604 ms | 2084 ms | 1E6
 **Sort**   | 2868 ms | 2980 ms | **1440 ms** | 1584 ms | 1564 ms | 3288 ms | 1E7
 **Exe Size** |15'384 | 16'760  | 25'088  | 23'800  | 28'912  | **12'992**  | NA
@@ -23,6 +24,7 @@ Notes:
 
 * M\*LIB+: M\*LIB with mempool option activated (replacing malloc).
 * Dict S: Dictionary with 8 bytes type, whereas Dict B: Dictionary with 256 bytes type.
+* Dict S C11: Compiled in C11 instead of C99.
 * RBtree bench for KLIB uses B-Tree
 * Qt5 doesn't have a container whish is a set offering total ordering. As such, it was QMap which was tested instead.
 * Glib uses its own memory allocator (gslice).
