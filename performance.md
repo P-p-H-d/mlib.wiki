@@ -155,3 +155,5 @@ with use of M\*LIB mempool allocators:
           tfw_pool w/ free (Big):    111ms
           tfw_pool w/ free (Mix):    302ms
            tfw_pool cr. & destr.:    99ms
+
+Performance of M\*LIB is very good!
