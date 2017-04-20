@@ -113,3 +113,45 @@ This is ***awesome***! Despite having ***a lot*** more of codes (due to the push
 The inner loop have been translated into a simple and efficient version. Not as simple as the pure array version, but simple enough to be at a point where CPU can execute both versions at similar speeds for x86-64 CPU!
 
 There is only one instruction I found suspicious: the je .L4 (I don't know what it is for. It seems like a nop operation in this context as %rdx can't be null).
+
+Mempool benchmark
+-------------------
+
+Benchmark from http://natsys-lab.blogspot.fr/2015/09/fast-memory-pool-allocators-boost-nginx.html
+with use of M\*LIB mempool allocators:
+
+               small object size:    24
+                 big object size:    240
+                huge object size:    8305
+
+              mallocfree (Small):    1763ms
+      mallocfree w/ free (Small):    1149ms
+                mallocfree (Big):    858ms
+        mallocfree w/ free (Big):    541ms
+
+             GLib slices (Small):    2228ms
+     GLib slices w/ free (Small):    1345ms
+               GLib slices (Big):    725ms
+       GLib slices w/ free (Big):    381ms
+ 
+             boost::pool (Small):    965ms
+     boost::pool w/ free (Small):    562ms
+               boost::pool (Big):    526ms
+       boost::pool w/ free (Big):    470ms
+        boost::pool cr. & destr.:    264ms
+
+                ngx_pool (Small):    806ms
+                  ngx_pool (Big):    445ms
+          ngx_pool w/ free (Mix):    2767ms
+           ngx_pool cr. & destr.:    216ms
+
+           M*LIB mempool (Small):    465ms
+             M*LIB mempool (Big):    353ms
+     M*LIB mempool w/ free (Mix):    275ms
+ 
+                tfw_pool (Small):    858ms
+        tfw_pool w/ free (Small):    290ms
+                  tfw_pool (Big):    312ms
+          tfw_pool w/ free (Big):    111ms
+          tfw_pool w/ free (Mix):    302ms
+           tfw_pool cr. & destr.:    99ms
