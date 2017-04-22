@@ -161,7 +161,7 @@ Performance of M\*LIB is very good!
 UDP Benchmark
 ---------------
 
-UDP Benchmark is an integer / string benchmark developed by the author of KLIB.
+UDP Benchmark is an integer / string benchmark for associated arrays developed by the author of KLIB.
 It can, be found [here](https://github.com/attractivechaos/benchmarks/tree/master/udb).
 More information about the benchmark is available [here](https://attractivechaos.wordpress.com/2008/08/28/comparison-of-hash-table-libraries/).
 
