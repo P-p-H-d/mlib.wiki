@@ -1,4 +1,4 @@
-Micro Benchmark ([Best of](https://en.wikipedia.org/wiki/Greatest_hits_album) 3 runs):
+Micro Benchmark ([Best of](https://en.wikipedia.org/wiki/Best_of) 3 runs):
 ---------------------------------
 
 Type      |  M\*LIB  | M\*LIB+  | G++ STL | KLIB    | Qt      | GLIB   |Size
