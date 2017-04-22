@@ -215,7 +215,7 @@ The M\*lib code used by the benchmark is:
           return udb_benchmark(argc, argv, test_int, test_str);
         }
 
-The results are:
+The results for N=5000000 (default value) are:
 
 Library|Integer Time|String Time
 -------|------------|-----------
