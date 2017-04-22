@@ -223,7 +223,6 @@ google_dense|0.660 | 2.800
 khash|0.820 | 2.620
 mlib|0.870 | 2.590
 unordered_map_gcc|1.840 | 3.750
-glib_tree|14.120 | 18.890
 sgi_hash_map|2.160 | 3.380
 glib_hash|2.580 | 3.040
 google_sparse|2.580 | 6.780
@@ -234,5 +233,6 @@ stx_btree|3.220 | 14.590
 kbtree|4.000 | 14.740
 sgi_map|7.470 | 14.700
 NP_rbtree|8.810 | 16.080
+glib_tree|14.120 | 18.890
 
 Performance of M\*LIB is also very good!
