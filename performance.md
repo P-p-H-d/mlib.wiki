@@ -145,10 +145,6 @@ with use of M\*LIB mempool allocators:
           ngx_pool w/ free (Mix):    2767ms
            ngx_pool cr. & destr.:    216ms
 
-           M*LIB mempool (Small):    465ms
-             M*LIB mempool (Big):    353ms
-     M*LIB mempool w/ free (Mix):    275ms
- 
                 tfw_pool (Small):    858ms
         tfw_pool w/ free (Small):    290ms
                   tfw_pool (Big):    312ms
@@ -156,14 +152,18 @@ with use of M\*LIB mempool allocators:
           tfw_pool w/ free (Mix):    302ms
            tfw_pool cr. & destr.:    99ms
 
+           M*LIB mempool (Small):    465ms
+             M*LIB mempool (Big):    353ms
+     M*LIB mempool w/ free (Mix):    275ms
+ 
 Performance of M\*LIB is very good!
 
 UDP Benchmark
 ---------------
 
 UDP Benchmark is an integer / string benchmark developed by the author of KLIB.
-It can, be found [here](https://github.com/attractivechaos/benchmarks/tree/master/udb)
-More information is available [here](https://attractivechaos.wordpress.com/2008/08/28/comparison-of-hash-table-libraries/)
+It can, be found [here](https://github.com/attractivechaos/benchmarks/tree/master/udb).
+More information about the benchmark is available [here](https://attractivechaos.wordpress.com/2008/08/28/comparison-of-hash-table-libraries/).
 
 The M\*lib code used by the benchmark is:
 
