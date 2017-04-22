@@ -221,7 +221,7 @@ Library|Integer Time|String Time
 -------|------------|-----------
 google_dense|0.660 | 2.800
 khash|0.820 | 2.620
-mlib|0.870 | 2.590
+mlib/dict|0.870 | 2.590
 unordered_map_gcc|1.840 | 3.750
 sgi_hash_map|2.160 | 3.380
 glib_hash|2.580 | 3.040
