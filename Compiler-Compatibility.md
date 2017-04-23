@@ -18,9 +18,9 @@ Linux-tcc GIT| **ko**
 NOTES: 
 
 * Variadic macros are not properly supported by Microsoft Visual C++ compiler, resulting in huge incompatibility with M\*LIB. See [here](https://docs.microsoft.com/en-us/cpp/visual-cpp-language-conformance#note_3) or [here](http://stackoverflow.com/questions/5134523/msvc-doesnt-expand-va-args-correctly#5134656)
-* Tcc has some bug in its preprocessor too. See [here](http://lists.nongnu.org/archive/html/tinycc-devel/2017-04/msg00004.html).
+* Tcc has some bug in its preprocessor too. See [here](http://lists.nongnu.org/archive/html/tinycc-devel/2017-04/msg00004.html). Other bugs remain too.
 * clang 3.5 shall have a working stdatomic.h.
-* clang may produce a lot of warnings about unused 'static inline'. This behavior is considered as a [bug](https://bugs.llvm.org//show_bug.cgi?id=22712) by clang maintainers.
+* clang may produce a lot of warnings about unused 'static inline' functions. This behavior is considered as a [bug](https://bugs.llvm.org//show_bug.cgi?id=22712) by clang maintainers.
 
 stdatomic
 ---------
