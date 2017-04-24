@@ -1,20 +1,20 @@
 Micro Benchmark ([Best of](https://en.wikipedia.org/wiki/Best_of) 3 runs):
 ---------------------------------
 
-Type      |  M\*LIB  | M\*LIB+  | G++ STL | KLIB    | Qt      | GLIB   |Size
------------|---------|---------|---------|---------|---------|---------|----
-**List**   |1840 ms  | **684 ms**  | 1988 ms | 2912 ms | 1932 ms | 1616 ms | 1E7
-**Array**  | 592 ms  | **580 ms**  | 1716 ms | 612 ms  | 3264 ms | 3224 ms | 1E8
-**Rbtree** | 2700 ms | 2364 ms | 2840 ms | **596 ms**  | 2884 ms | 4968 ms | 1E6
-**Dict S** | 640 ms  | 492 ms  | 1036 ms | **208 ms**  | 880 ms  | 760 ms  | 1E6
-**Dict S C11** | 472 ms  | 328 ms  | NA | NA  | NA  | NA  | 1E6
-**Dict B** | 2400 ms | **1792 ms** | 2836 ms | 3084 ms | 2604 ms | 2084 ms | 1E6
-**Sort**   | 2868 ms | 2980 ms | **1440 ms** | 1584 ms | 1564 ms | 3288 ms | 1E7
+Type     |   List  |  Array  |   Tree  |  Dict S | Dict B  | Sort
+---------|---------|---------|---------|---------|---------|-----
+M\*LIB   | 1840 ms | 592 ms  | 2700 ms |  **148 ms** | 2400 ms | 2868 ms
+M\*LIB+  |  **684 ms** | **580 ms**  | 2364 ms |  152 ms | **1792 ms** | 2980 ms
+G++ STL  | 1988 ms | 1716 ms | 2840 ms | 1036 ms | 2836 ms | **1440 ms**
+KLIB     | 2912 ms | 612 ms  | **596  ms** |  208 ms | 3084 ms | 1584 ms
+Qt       | 1932 ms | 3264 ms | 2884 ms |  880 ms | 2604 ms | 1564 ms
+GLIB     | 1616 ms | 3224 ms | 4968 ms |  760 ms | 2084 ms | 3288 ms
+Size     | 1E7     | 1E8     | 1E6     | 1E6     | 1E6     | 1E7
 
 Versions used:
 
 * G++: 6.1
-* M\*LIB (m star lib): 7f339f1358731da493ca18dbb0a700671df69e1b
+* M\*LIB (m star lib): 1919d33602f5e5b46ee270626a34964ebf20726c
 * KLIB: 325683f81164988acfc7a3014cf80d85efc39229
 * Qt 5.3.2
 * Glib: 2.42.1
@@ -23,8 +23,8 @@ Notes:
 
 * M\*LIB+: M\*LIB with mempool option activated (replacing malloc).
 * Dict S: Dictionary with 8 bytes type, whereas Dict B: Dictionary with 256 bytes type.
-* Dict S C11: Compiled in C11 instead of C99 (only for M\*lib) resulting in more specialized code being used.
-* RBtree bench for KLIB uses B-Tree
+* M\*LIB's Dict S used [Open Addressing](https://en.wikipedia.org/wiki/Open_addressing) and M\*LIB's Dict B used [separate chaining](https://en.wikipedia.org/wiki/Hash_table#Separate_chaining).
+* Tree means "Totally Sorted Tree": Red-Black Tree, B-Tree or equivalent.
 * Qt5 doesn't have a container whish is a set offering total ordering. As such, it was QMap which was tested instead.
 * Glib uses its own memory allocator (gslice).
 * Exe Size means the compiled executable size in bytes.
@@ -219,6 +219,7 @@ The results for N=5000000 (default value) are:
 
 Library|Integer Time|String Time
 -------|------------|-----------
+mlib/dict_oa|0.520 | 3.040
 google_dense|0.660 | 2.800
 khash|0.820 | 2.620
 mlib/dict|0.870 | 2.590
@@ -235,4 +236,8 @@ sgi_map|7.470 | 14.700
 NP_rbtree|8.810 | 16.080
 glib_tree|14.120 | 18.890
 
-Performance of M\*LIB is also very good!
+Performance of M\*LIB is very good!
+
+Note:
+
+* Performance of M\*LIB Open Adressing with string has to be investigated further.
