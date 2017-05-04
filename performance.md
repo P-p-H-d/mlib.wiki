@@ -27,7 +27,6 @@ Notes:
 * M\*LIB's Dict S used [Open Addressing](https://en.wikipedia.org/wiki/Open_addressing) and M\*LIB's Dict B used [separate chaining](https://en.wikipedia.org/wiki/Hash_table#Separate_chaining).
 * Qt5 doesn't have a container whish is a set offering total ordering. As such, it was QMap which was tested instead.
 * Glib uses its own memory allocator (gslice).
-* Exe Size means the compiled executable size in bytes.
 
 
 Code generation analysis:
