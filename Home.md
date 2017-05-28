@@ -1,4 +1,4 @@
-Welcome to the mlib wiki!
+Welcome to the m\*lib wiki!
 
 [Performance Chapter](performance)
 
