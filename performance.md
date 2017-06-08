@@ -9,6 +9,7 @@ G++ STL  | 1988 ms | 1716 ms | 2840 ms | 1036 ms | 2836 ms | **1440 ms**
 KLIB     | 2912 ms | 612 ms  | **596  ms** |  208 ms | 3084 ms | 1584 ms
 Qt       | 1932 ms | 3264 ms | 2884 ms |  880 ms | 2604 ms | 1564 ms
 GLIB     | 1616 ms | 3224 ms | 4968 ms |  760 ms | 2084 ms | 3288 ms
+LIBDYNAMIC|   NA   | 2100 ms |  NA     |  380 ms | 1800 ms | NA
 Size     | 1E7     | 1E8     | 1E6     | 1E6     | 1E6     | 1E7
 
 Versions used:
@@ -18,6 +19,7 @@ Versions used:
 * KLIB: 325683f81164988acfc7a3014cf80d85efc39229
 * Qt 5.3.2
 * Glib: 2.42.1
+* LIBDYNAMIC: 78e0362763af20ab6f9070c4a7dbcc4bd68ad29f
 
 Notes:
 
