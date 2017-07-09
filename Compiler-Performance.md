@@ -2,6 +2,7 @@ Here are the time taken by different compiler to preprocess the file bench-mlib.
 
 Compiler|Time
 --------|-----
+TCC GIT | 4.8s
 CLANG 3.5 | 4.9s
 CLANG 4.0| 8.1s
 GCC 7.1 | 9.8s
