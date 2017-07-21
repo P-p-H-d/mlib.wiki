@@ -37,7 +37,7 @@ Qt       | 572 ms | 952 ms | 1052 ms | 324 ms | 840 ms | 812 ms
 GLIB     | 620 ms | 1304 ms | 1516 ms | 260 ms | 752 ms | 1336 ms
 LIBDYNAMIC|   NA  | 1080 ms |  NA   | 116 ms | 652 ms | NA
 SPARSEPP |   NA   | NA      |  NA   | 184 ms | 1204 ms | NA
-COLLECTIONC|  648 ms | 1452 ms | 676 ms(1)| TODO| TODO | TODO 
+COLLECTIONC|  648 ms | 1452 ms | 676 ms(1)| 12ms(1) | 704ms(1) | TODO 
 Size     | 1E7    | 1E8     | 1E6   | 1E6    | 1E6     | 1E7
 
 Versions used:
@@ -59,7 +59,7 @@ Notes:
 * M\*LIB's Dict S used [Open Addressing](https://en.wikipedia.org/wiki/Open_addressing) and M\*LIB's Dict B used [separate chaining](https://en.wikipedia.org/wiki/Hash_table#Separate_chaining).
 * Qt5 doesn't have a container which is a set offering total ordering. As such, it was QMap which was tested instead.
 * Glib uses its own memory allocator (gslice).
-* (1) Questionable result. Need to be investigated.
+* (1) Bench program doesn't return the expected result. Need to be investigated.
 
 
 Code generation analysis:
