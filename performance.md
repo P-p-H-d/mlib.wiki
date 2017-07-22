@@ -30,15 +30,16 @@ Versions used:
 Type     |  List  |  Array |  Tree  | Dict S | Dict B | Sort
 ---------|--------|--------|--------|--------|--------|-----
 M\*LIB   | 528 ms | 288 ms | 852 ms |  36 ms | 728 ms | 1276 ms
-M\*LIB+  |  **116 ms** | **256 ms** | 700 ms | **32 ms** | **616 ms** | 1276 ms
+M\*LIB+  |  **116 ms** | **256 ms** | 700 ms | **32 ms** | 616 ms | 1276 ms
 G++ STL  | 568 ms | 680 ms | 932 ms | 396 ms | 1076 ms | **760 ms**
 KLIB     | 788 ms | **256 ms** | **212 ms** |  48 ms | 648 ms | 776 ms
 Qt       | 572 ms | 952 ms | 1052 ms | 324 ms | 840 ms | 812 ms
 GLIB     | 620 ms | 1304 ms | 1516 ms | 260 ms | 752 ms | 1336 ms
 LIBDYNAMIC|   NA  | 1080 ms |  NA   | 116 ms | 652 ms | NA
-SPARSEPP |   NA   | NA      |  NA   | 184 ms | 1204 ms | NA
+SPARSEPP |   NA   | NA     |  NA   | 184 ms | 1204 ms | NA
 COLLECTIONC|  648 ms | 1452 ms | 676 ms(1)| 12ms(1) | 704ms(1) | 2748 ms 
-Size     | 1E7    | 1E8     | 1E6   | 1E6    | 1E6     | 1E7
+TOMMYDS  | 572 ms | 572 ms | 1116 ms | 200 ms | **584 ms**| NA 
+Size     | 1E7    | 1E8    | 1E6   | 1E6    | 1E6     | 1E7
 
 Versions used:
 
@@ -50,6 +51,7 @@ Versions used:
 * LIBDYNAMIC: 78e0362763af20ab6f9070c4a7dbcc4bd68ad29f
 * SPARSEPP: 42ea9cccc00d101ebf9d3ff19ccfc479263d2e61
 * CollectionsC: cc2bbb51958329daf3c0ce72bdcac51dbbe7616a
+* Tommy DS: 853695fae0467d61e9fa15f3747aafdbd987328c
 
 Notes:
 
@@ -59,8 +61,8 @@ Notes:
 * M\*LIB's Dict S used [Open Addressing](https://en.wikipedia.org/wiki/Open_addressing) and M\*LIB's Dict B used [separate chaining](https://en.wikipedia.org/wiki/Hash_table#Separate_chaining).
 * Qt5 doesn't have a container which is a set offering total ordering. As such, it was QMap which was tested instead.
 * Glib uses its own memory allocator (gslice).
-* (1) Bench program doesn't return the expected result. Need to be investigated.
-
+* (1) Bench program doesn't return the expected result. Need to be investigated (Results are likely wrong).
+* Tommy DS doesn't have a insert_or_replace function, as such, it is insert alone which is benched (two equal keys can both be appended in the dictionary).
 
 Code generation analysis:
 ---------------------------------
