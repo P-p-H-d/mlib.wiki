@@ -52,6 +52,8 @@ Versions used:
 * Glib: 2.42.1
 * LIBDYNAMIC: 78e0362763af20ab6f9070c4a7dbcc4bd68ad29f
 * SPARSEPP: 42ea9cccc00d101ebf9d3ff19ccfc479263d2e61
+* Flat Hash Map: 2ceada9f7fb5c6d808e33546882fc63662e10e79
+* Hopscotch Map: 0f3e23e07488dfad685e747ed32a69ecdcd39f85
 * CollectionsC: cc2bbb51958329daf3c0ce72bdcac51dbbe7616a
 * Tommy DS: 853695fae0467d61e9fa15f3747aafdbd987328c
 
