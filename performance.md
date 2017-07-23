@@ -57,6 +57,7 @@ Versions used:
 * Hopscotch Map: 0f3e23e07488dfad685e747ed32a69ecdcd39f85
 * CollectionsC: cc2bbb51958329daf3c0ce72bdcac51dbbe7616a
 * Tommy DS: 853695fae0467d61e9fa15f3747aafdbd987328c
+* UTHASH : 30eb2ea184e369febebf147594b4ded432d21a5e
 
 Notes:
 
