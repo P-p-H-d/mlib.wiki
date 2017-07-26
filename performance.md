@@ -61,6 +61,21 @@ Versions used:
 * UTHASH : 30eb2ea184e369febebf147594b4ded432d21a5e
 * QLIBC: 03a8ce035391adf88d6d755f9a26967c16a1a567
 
+## Intel Core i5 4590 @3.3GHz
+
+Type     |   List  |  Array  |   Tree  |  Dict S | Dict B  | Sort
+---------|---------|---------|---------|---------|---------|-----
+M\*LIB   | 2433 ms | 421 ms  | 1279 ms |  **93 ms** | 1154 ms | 1544 ms
+M\*LIB+  |  **249 ms** | **390 ms**  | 904 ms |  ***93 ms*** | **889 ms** | 1591 ms
+VC++ STL  | 1331 ms | 1789 ms | 1306 ms | 396 ms | 1426 ms | **1044 ms**
+Size     | 1E7     | 1E8     | 1E6     | 1E6     | 1E6     | 1E7
+
+Versions used:
+
+* G++: 6.1
+* M\*LIB (m star lib): b49e286ae2142946b5cc4260609a01b1c42f890c
+* VC++ 19.00.24210
+
 Notes:
 
 * Tree means "Totally Sorted Tree": Red-Black Tree, B-Tree or equivalent.
