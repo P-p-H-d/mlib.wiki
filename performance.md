@@ -176,7 +176,7 @@ Mempool benchmark
 -------------------
 
 Benchmark from http://natsys-lab.blogspot.fr/2015/09/fast-memory-pool-allocators-boost-nginx.html
-with use of M\*LIB mempool allocators:
+with use of M\*LIB mempool allocators on a core 2 duo:
 
                small object size:    24
                  big object size:    240
@@ -214,7 +214,7 @@ with use of M\*LIB mempool allocators:
              M*LIB mempool (Big):    353ms
      M*LIB mempool w/ free (Mix):    275ms
  
-Performance of M\*LIB's mempool is very good!
+Performance of M\*LIB is excellent!
 
 UDP Benchmark
 ---------------
@@ -274,7 +274,7 @@ The M\*lib code used by the benchmark is:
           return udb_benchmark(argc, argv, test_int, test_str);
         }
 
-The results for N=5000000 (default value) are:
+The results for N=5000000 (default value) for a Core 2 Duo are:
 
 Library|Integer Time|String Time
 -------|------------|-----------
@@ -295,8 +295,44 @@ sgi_map|7.470 | 14.700
 NP_rbtree|8.810 | 16.080
 glib_tree|14.120 | 18.890
 
-Performance of M\*LIB is very good!
+Performance of M\*LIB is excellent!
 
 Note:
 
 * Performance of M\*LIB Open Adressing with string has to be investigated further.
+
+BSTRLIB Benchmark
+---------------
+
+See [here](http://bstring.sourceforge.net/) for more information.
+Executed on a Intel Core I5 4690K :
+
+Library|Operation|Operation per second
+-------|------------|-----------
+std::string | empty constructor:      | 18793739222378424.0
+std::string | non-empty constructor:  |          39977471.2
+std::string | char \* assignment:     |         149258899.0
+std::string | char extraction:        |         970032159.4
+std::string | scan:                   |          21702654.1
+std::string | concatenation:          |          95007627.5
+std::string | replace:                |          33319479.3
+CBString | empty constructor:         |          53152464.7
+CBString | non-empty constructor:     |          38588203.4
+CBString | char \* assignment:        |          105774278.6
+CBString | char extraction:           |         957096659.7
+CBString | scan:                      |          37820380.3
+CBString | concatenation:             |          93148429.6
+CBString | replace:                   |          25786793.8
+M\*LIB string | empty constructor:    | 18568484509178948.0
+M\*LIB string | non-empty constructor:|           48552910.3
+M\*LIB string | char \* assignment:   |           429362073.2
+M\*LIB string | char extraction:      |          958239111.9
+M\*LIB string | scan:                 |         1896506485.6
+M\*LIB string | concatenation:        |            1539288.7
+M\*LIB string | replace:              |           59030011.5
+
+Note: 
+
+* empty constructors benchmark for C++ & M\*LIB are totally broken as the compiler is able to optimize away the loop.
+* M\*LIB version ad24e936c689a069ae728e9d2b1a0c209740668a
+* BSTRLIB version  f0ff1e808102a42cdc7204a4bb6fe231a24c4546
