@@ -333,8 +333,8 @@ M\*LIB string | replace:              |           59030011.5
 
 Note: 
 
-* empty constructors benchmark for C++ & M\*LIB are totally broken as the compiler is able to optimize away the loop.
+* empty constructors benchmark for C++ & M\*LIB are totally broken as the compiler is able to optimize away the loop. To investigate if other benchmarks are not broken too.
 * M\*LIB version ad24e936c689a069ae728e9d2b1a0c209740668a
 * BSTRLIB version  f0ff1e808102a42cdc7204a4bb6fe231a24c4546
 * build with GCC 7.1
-* M\*LIB concatenation low performance seems to be due to GCC 7 which miscompiles something (performance with GCC 4.9 is much higher). to investigate.
+* M\*LIB concatenation very low performance seems to be due to GCC 7 (performance with GCC 4.9 or clang is **much** higher). to investigate.
