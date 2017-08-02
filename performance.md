@@ -304,7 +304,7 @@ Note:
 BSTRLIB Benchmark
 ---------------
 
-See [here](http://bstring.sourceforge.net/) for more information.
+See [here](http://bstring.sourceforge.net/features.html) for more information.
 Executed on a Intel Core I5 4690K :
 
 Library|Operation|Operation per second
