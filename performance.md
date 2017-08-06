@@ -306,6 +306,8 @@ String Benchmark
 
 This benchmark is taken from [Bstring benchmark](http://bstring.sourceforge.net/features.html)
 
+This table show the number of operations per second on a core i5 7690K :
+
    Operations    |   GCC STL  |  CBString  |   M\*LIB
 -----------------|------------|------------|-------------
 Empty Constructor|**3883237520.6**| 51046092.4 | 3879814654.4
@@ -315,6 +317,18 @@ Extraction       | 860737969.3|857736276.4 | **865184993.8**
 Scan             | 21490547.6 | 35415236.0 | **1946679044.4**
 Concatenation    | 93116390.1 | 95936980.8 | **392972178.4**
 Replace          | 33301388.1 | 25434572.3 | **59704319.8**
+
+The same table but normalized:
+
+   Operations    |   GCC STL  |  CBString  |   M\*LIB
+-----------------+------------+------------+-------------
+Empty Constructor|**100.0**| 1.1 | 99.9
+Non-empty ctror  | 100.0 | 93.8 | **123.0**
+Assignement      | 100.0 | 71.3 | **291.3**
+Extraction       | 100.0 | 99.6 | **100.0**
+Scan             | 100.0 | 164.8 | **9058.3**
+Concatenation    | 100.0 | 103.0 | **422.0**
+Replace          | 100.0 | 76.3 | **179.3**
 
 Notes: 
 
