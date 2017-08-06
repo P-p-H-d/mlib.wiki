@@ -232,8 +232,8 @@ The M\*lib code used by the benchmark is:
         #include "m-mempool.h"
         
         /* NOTE: Using mempool interface is slighty faster */
-        DICT_DEF2(int, int, M_OPLIST_CAT( (MEMPOOL(mpool_int), MEMPOOL_LINKAGE(static)), M_DEFAULT_OPLIST), int, M_DEFAULT_OPLIST)
-        DICT_DEF2(str, const char *, M_OPLIST_CAT ((MEMPOOL(mpool_str), MEMPOOL_LINKAGE(static)), M_CSTR_OPLIST), int, M_DEFAULT_OPLIST)
+        DICT_DEF2(dict_int, int, M_OPLIST_CAT( (MEMPOOL(mpool_int), MEMPOOL_LINKAGE(static)), M_DEFAULT_OPLIST), int, M_DEFAULT_OPLIST)
+        DICT_DEF2(dict_str, const char *, M_OPLIST_CAT ((MEMPOOL(mpool_str), MEMPOOL_LINKAGE(static)), M_CSTR_OPLIST), int, M_DEFAULT_OPLIST)
         
         int test_int(int N, const unsigned *data)
         {
@@ -300,3 +300,26 @@ Performance of M\*LIB is excellent!
 Note:
 
 * Performance of M\*LIB Open Adressing with string has to be investigated further.
+
+String Benchmark
+---------------
+
+This benchmark is taken from [Bstring benchmark](http://bstring.sourceforge.net/features.html)
+
+   Operations    |   GCC STL  |  CBString  |   M\*LIB
+-----------------|------------|------------|-------------
+Empty Constructor|**3883237520.6**| 51046092.4 | 3879814654.4
+Non-empty ctror  | 40062181.6 | 37571681.3 | **49278916.5**
+Assignement      | 148490720.8|105879336.7 | **432586534.5**
+Extraction       | 860737969.3|857736276.4 | **865184993.8**
+Scan             | 21490547.6 | 35415236.0 | **1946679044.4**
+Concatenation    | 93116390.1 | 95936980.8 | **392972178.4**
+Replace          | 33301388.1 | 25434572.3 | **59704319.8**
+
+Notes: 
+
+* GCC 7.1, 
+* M\*LIB f0c03853f8c1c74ab3c86da66720893654bfeadf
+* Better String f0ff1e808102a42cdc7204a4bb6fe231a24c4546
+* This benchmark is a little bit unfair for Better String as operations on constants strings can be optimized very heavily for STL & M\*LIB.
+
