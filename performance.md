@@ -39,7 +39,7 @@ LIBDYNAMIC|   NA  | 1080 ms |  NA   | 116 ms | 652 ms | NA
 SPARSEPP |   NA   | NA     |  NA   | 184 ms | 1204 ms | NA
 FLAT HASH MAP | NA | NA    |  NA   | 116 ms | 904 ms | NA
 HOPSCOTCH MAP | NA | NA    |  NA   | 68 ms  | 744 ms | NA
-GOOGLE DENSE HMAP| NA | NA |  NA   | 52 ms | 760 ms | NA
+DENSE HMAP| NA | NA |  NA   | 52 ms | 760 ms | NA
 COLLECTIONC|  648 ms | 1452 ms | 676 ms(1)| 12ms(1) | 704ms(1) | 2748 ms 
 TOMMYDS  | 572 ms | 572 ms | 1116 ms | 200 ms | **584 ms**| NA 
 UTHASH   | 536 ms | 852 ms | NA    | 456 ms | 1312 ms | 1296 ms
