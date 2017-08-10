@@ -39,6 +39,7 @@ LIBDYNAMIC|   NA  | 1080 ms |  NA   | 116 ms | 652 ms | NA
 SPARSEPP |   NA   | NA     |  NA   | 184 ms | 1204 ms | NA
 FLAT HASH MAP | NA | NA    |  NA   | 116 ms | 904 ms | NA
 HOPSCOTCH MAP | NA | NA    |  NA   | 68 ms  | 744 ms | NA
+GOOGLE DENSE HMAP| NA | NA |  NA   | 52 ms | 760 ms | NA
 COLLECTIONC|  648 ms | 1452 ms | 676 ms(1)| 12ms(1) | 704ms(1) | 2748 ms 
 TOMMYDS  | 572 ms | 572 ms | 1116 ms | 200 ms | **584 ms**| NA 
 UTHASH   | 536 ms | 852 ms | NA    | 456 ms | 1312 ms | 1296 ms
@@ -60,6 +61,7 @@ Versions used:
 * Tommy DS: 853695fae0467d61e9fa15f3747aafdbd987328c
 * UTHASH : 30eb2ea184e369febebf147594b4ded432d21a5e
 * QLIBC: 03a8ce035391adf88d6d755f9a26967c16a1a567
+* GOOGLE DENSE HASH MAP/SPARSE HASH MAP: 4cb924025b8c622d1a1e11f4c1e9db15410c75fb
 
 ## Intel Core i5 4590 @3.3GHz
 
