@@ -37,7 +37,7 @@ Qt       | 572 ms | 952 ms | 1052 ms | 324 ms | 840 ms | 812 ms
 GLIB     | 620 ms | 1304 ms | 1516 ms | 260 ms | 752 ms | 1336 ms
 LIBDYNAMIC|   NA  | 1080 ms |  NA   | 116 ms | 652 ms | NA
 SPARSEPP |   NA   | NA     |  NA   | 184 ms | 1204 ms | NA
-FLAT HASH MAP | NA | NA    |  NA   | 116 ms | 904 ms | NA
+FLAT HMAP | NA | NA    |  NA   | 116 ms | 904 ms | NA
 HOPSCOTCH MAP | NA | NA    |  NA   | 68 ms  | 744 ms | NA
 DENSE HMAP| NA | NA |  NA   | 52 ms | 760 ms | NA
 COLLECTIONC|  648 ms | 1452 ms | 676 ms(1)| 12ms(1) | 704ms(1) | 2748 ms 
