@@ -3,7 +3,7 @@ Micro Benchmark ([Best of](https://en.wikipedia.org/wiki/Best_of) 3 runs):
 
 Benchmark code is available in bench directory.
 
-## Intel Core 2 Duo @2.1GHz
+## Intel Core 2 Duo T6500 @2.1GHz
 
 Type     |   List  |  Array  |   Tree  |  Dict S | Dict B  | Sort
 ---------|---------|---------|---------|---------|---------|-----
