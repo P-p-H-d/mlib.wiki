@@ -63,6 +63,21 @@ Versions used:
 * QLIBC: 03a8ce035391adf88d6d755f9a26967c16a1a567
 * GOOGLE DENSE HASH MAP/SPARSE HASH MAP: 4cb924025b8c622d1a1e11f4c1e9db15410c75fb
 
+Type     |  Queue MPMC  
+---------|--------
+M\*LIB   | 583 ms 
+M\*LIB+  |  **95 ms** 
+LIBLFDS  | 105 ms  
+CONCURRENT QUEUE   | 280 ms 
+BOOST LOCKFREE    | 337 s 
+Size     | 1E6    
+
+* G++: 7.1
+* M\*LIB (m star lib): cfb16e06cc97965087dbd64f030e6907a289e0b8
+* LIBLFDS: 7.1.1
+* CONCURRENT QUEUE: b276773a1babd702b020a91ea2443985a65bab11
+* BOOST: 1.55
+
 ## Intel Core i5 4590 @3.3GHz
 
 Type     |   List  |  Array  |   Tree  |  Dict S | Dict B  | Sort
@@ -81,9 +96,9 @@ Versions used:
 Notes:
 
 * Tree means "Totally Sorted Tree": Red-Black Tree, B-Tree or equivalent.
-* Dict S: Dictionary with 8 bytes type, whereas Dict B: Dictionary with 256 bytes type.
-* M\*LIB+: M\*LIB with mempool option activated (replacing malloc).
-* M\*LIB's Dict S used [Open Addressing](https://en.wikipedia.org/wiki/Open_addressing) and M\*LIB's Dict B used [separate chaining](https://en.wikipedia.org/wiki/Hash_table#Separate_chaining).
+* Dict S: Dictionary with 8 bytes type, whereas Dict B: Dictionary with 256 bytes type .
+* M\*LIB+: M\*LIB with mempool option activated (replacing malloc). For queue, it means use of the lock-free queue instead of the classic buffer.
+* M\*LIB's Dict S used [Open Addressing](https://en.wikipedia.org/wiki/Open_addressing) and M\*LIB's Dict B used [separate chaining](https://en.wikipedia.org/wiki/Hash_table#Separate_chaining). 
 * Qt5 doesn't have a container which is a set offering total ordering. As such, it was QMap which was tested instead.
 * Glib uses its own memory allocator (gslice).
 * (1) Bench program doesn't return the expected result. Need to be investigated (Results are likely wrong).
