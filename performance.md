@@ -93,7 +93,7 @@ Versions used:
 * M\*LIB (m star lib): b49e286ae2142946b5cc4260609a01b1c42f890c
 * VC++ 19.00.24210
 
-Notes:
+_Notes:_
 
 * Tree means "Totally Sorted Tree": Red-Black Tree, B-Tree or equivalent.
 * Dict S: Dictionary with 8 bytes type, whereas Dict B: Dictionary with 256 bytes type .
