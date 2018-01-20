@@ -231,7 +231,7 @@ with use of M\*LIB mempool allocators on a core 2 duo:
              M*LIB mempool (Big):    353ms
      M*LIB mempool w/ free (Mix):    275ms
  
-Performance of M\*LIB is excellent!
+M\*LIB performs very good on this test.
 
 UDP Benchmark
 ---------------
@@ -312,7 +312,8 @@ sgi_map|7.470 | 14.700
 NP_rbtree|8.810 | 16.080
 glib_tree|14.120 | 18.890
 
-Performance of M\*LIB is excellent!
+M\*LIB performs also ery good on this test.
+
 
 Note:
 
