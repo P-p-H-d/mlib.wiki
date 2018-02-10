@@ -23,3 +23,6 @@ hash_set      | set        |
 hash_multiset | NA         | Not available
 hash_map      | dict or oa_dict     | It depends on the required performance.
 hash_multimap | NA         | Not available
+unique_ptr    | NA         | Not available. Use plain old pointer instead
+shared_ptr    | shared_ptr |
+weak_ptr      | NA         |
