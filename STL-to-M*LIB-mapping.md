@@ -2,6 +2,7 @@ STL| M*LIB      | Comment
 --------------|------------|-----------------------------
 pair          | tuple      | Create a tuple of two fields
 tuple         | tuple      | 
+optional      | variant    |
 variant       | variant    |
 array         | NA         | Use plain array
 valarray      | NA         | Not available
