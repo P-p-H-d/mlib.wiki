@@ -324,7 +324,7 @@ String Benchmark
 
 This benchmark is taken from [Bstring benchmark](http://bstring.sourceforge.net/features.html)
 
-This table show the number of operations per second on a core i5 7690K :
+This table show the number of operations per second on a core i5 4690K :
 
    Operations    |   GCC STL  |  CBString  |   M\*LIB
 -----------------|------------|------------|-------------
