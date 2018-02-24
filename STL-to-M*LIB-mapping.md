@@ -9,12 +9,12 @@ valarray      | NA         | Not available
 bitset        | bitset     |
 string        | string     | Only char supported
 vector        | array      |
-list          | list or i-list or deque | No doubly list available. Use singly or intrusive list or deque
+list          | NA         | No doubly list available. Use singly or intrusive list or deque
 slist         | list       |
 deque         | deque      | 
-queue         | buffer     | Fixed size for buffer and thread safe
-stack         | buffer     | Fixed size for buffer and thread safe
-priority queue|prioqueue   |
+queue         | deque      | Use directly deque
+stack         | array      | Use directly array
+priority queue| prioqueue  |
 set           | set        | Use hash version instead
 multiset      | NA         | Use set of list
 map           | rbtree     |
