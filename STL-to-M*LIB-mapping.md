@@ -9,8 +9,9 @@ valarray      | NA         | Not available
 bitset        | bitset     |
 string        | string     | Only char supported
 vector        | array      |
-list          | NA         | No doubly list available. Use singly or intrusive list or deque
+list          | NA         | No doubly list available. Use singly or dual-push orintrusive list or deque
 slist         | list       |
+NA            | dual push list |
 deque         | deque      | 
 queue         | deque      | Use directly deque
 stack         | array      | Use directly array
@@ -34,3 +35,4 @@ NA            | Bounded LF SPSC Queue |
 NA            | SPSC LF Snapshot |
 NA            | SPMC LF Snapshot |
 NA            | MPMC LF Snapshot |
+NA            | Bounded shared resource |
