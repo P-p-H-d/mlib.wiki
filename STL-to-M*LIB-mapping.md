@@ -21,8 +21,16 @@ map           | rbtree     |
 multimap      | NA         | Use map of list
 hash_set      | set        | 
 hash_multiset | NA         | Use set of list
-hash_map      | dict or oa_dict     | It depends on the required performance.
+hash_map      | dict       | 
 hash_multimap | NA         | Use dict of list
 unique_ptr    | NA         | Use plain old pointer instead
 shared_ptr    | shared_ptr |
 weak_ptr      | NA         |
+NA            | Open Addressing Dict    |
+NA            | Bounded LB Queue |
+NA            | Bounded LB Stack |
+NA            | Bounded LF MPMC Queue |
+NA            | Bounded LF SPSC Queue |
+NA            | SPSC LF Snapshot |
+NA            | SPMC LF Snapshot |
+NA            | MPMC LF Snapshot |
