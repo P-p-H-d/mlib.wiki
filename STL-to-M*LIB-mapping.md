@@ -10,7 +10,7 @@ bitset        | bitset     |
 string        | string     | Only char supported
 vector        | array      |
 list          | NA         | No doubly list available. Use singly or dual-push orintrusive list or deque
-slist         | list       |
+forward list  | list       |
 NA            | dual push list |
 deque         | deque      | 
 queue         | deque      | Use directly deque
