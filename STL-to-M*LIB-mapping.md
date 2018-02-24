@@ -10,7 +10,7 @@ bitset        | bitset     |
 string        | string     | Only char supported
 vector        | array      |
 list          | NA         | No doubly list available. Use singly or dual-push orintrusive list or deque
-forward list  | list       |
+forward list  | list       | M*LIb lib is backward instead of forward.
 NA            | dual push list |
 deque         | deque      | 
 queue         | deque      | Use directly deque
