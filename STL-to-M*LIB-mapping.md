@@ -27,6 +27,7 @@ hash_multimap | NA         | Use dict of list
 unique_ptr    | NA         | Use plain old pointer instead
 shared_ptr    | shared_ptr |
 weak_ptr      | NA         |
+NA            | Stored Hash Dict    |
 NA            | Open Addressing Dict    |
 NA            | Bounded LB Queue |
 NA            | Bounded LB Stack |
