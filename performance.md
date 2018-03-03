@@ -183,7 +183,7 @@ This is a fair and simple translation of the C code: the inner loop is simple an
 	movq	%rax, %rdi
 	call	free
 
-This is ***awesome***! Despite having ***a lot*** more of codes (due to the push_back operator checking that it doesn't have to realloc the array to be able to push the data), all this code have been ***optimized out*** by the compiler!
+Despite having ***a lot*** more of codes (due to the push_back operator checking that it doesn't have to realloc the array to be able to push the data), all this code have been ***optimized out*** by the compiler!
 
 The inner loop have been translated into a simple and efficient version. Not as simple as the pure array version, but simple enough to be at a point where CPU can execute both versions at similar speeds for x86-64 CPU!
 
@@ -312,7 +312,7 @@ sgi_map|7.470 | 14.700
 NP_rbtree|8.810 | 16.080
 glib_tree|14.120 | 18.890
 
-M\*LIB performs also ery good on this test.
+M\*LIB performs also very good on this test.
 
 
 Note:
@@ -353,5 +353,5 @@ Notes:
 * GCC 7.1, 
 * M\*LIB f0c03853f8c1c74ab3c86da66720893654bfeadf
 * Better String f0ff1e808102a42cdc7204a4bb6fe231a24c4546
-* This benchmark is a little bit unfair for Better String as operations on constants strings can be optimized very heavily for STL & M\*LIB.
+* This benchmark is unfair for Better String as operations on constants strings can be optimized very heavily for STL & M\*LIB.
 
