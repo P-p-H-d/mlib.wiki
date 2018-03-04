@@ -11,10 +11,10 @@ string        | string     | Only char supported
 vector        | array      |
 list          | NA         | No doubly list available. Use singly or dual-push orintrusive list or deque
 forward list  | list       | M*LIb lib is backward instead of forward.
-NA            | dual push list |
+NA            | dual push list | Use STL list
 deque         | deque      | 
-queue         | deque      | Use directly deque
-stack         | array      | Use directly array
+queue         | deque      | Use directly deque or dual push list
+stack         | array      | Use directly array or list or dual push list
 priority queue| prioqueue  |
 set           | set        | Use hash version instead
 multiset      | NA         | Use set of list
