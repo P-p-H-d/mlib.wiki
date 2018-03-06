@@ -13,3 +13,5 @@ C GCC  | 2.598s | 1.31
 
 GCC 7.3
 M*LIB b7c86ee01eda29caed26b9443ec24379c0c04b8d
+
+Due to the low adoption rate of M*LIB, this contribution is not part of the official benchmark. See [here](https://alioth.debian.org/tracker/index.php?func=detail&aid=315927&group_id=100815&atid=413122) for details.
