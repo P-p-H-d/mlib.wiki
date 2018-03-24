@@ -21,3 +21,5 @@ DictOA      | **156**     |  260      | 160     | 160       | 664
 DictS       | **1796**    |  1840     | 1812    | 1828      | 2444
 Sort        | 2860    |  2916     | 2848    | **2744**      | 4636
 Stable Sort | **1660**    |  1764     | 1728    | 1816      | 3756
+
+I don't know what GCC7 does for the array but it seems very effective!
