@@ -8,6 +8,7 @@ array         | NA         | Use plain array
 valarray      | NA         | Not available
 bitset        | bitset     |
 string        | string     | Only char supported
+NA?           | Bounded string |
 vector        | array      |
 list          | NA         | No doubly list available. Use singly or dual-push orintrusive list or deque
 forward list  | list       | M*LIb lib is backward instead of forward.
