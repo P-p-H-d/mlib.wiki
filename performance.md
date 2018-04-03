@@ -65,18 +65,18 @@ Versions used:
 
 Type     |  Queue MPMC  
 ---------|--------
-M\*LIB LB   | 583 ms 
-M\*LIB LF  |  **95 ms** 
+M\*LIB LB   | 384 ms 
+M\*LIB LF  |  **92 ms** 
 LIBLFDS  | 105 ms  
 CONCURRENT QUEUE   | 280 ms 
-BOOST LOCKFREE    | 337 s 
+BOOST LOCKFREE    | 348 s 
 Size     | 1E6    
 
-* G++: 7.1
-* M\*LIB (m star lib): cfb16e06cc97965087dbd64f030e6907a289e0b8
+* G++: 7.3
+* M\*LIB (m star lib): d7ece50ed0a42b73d725b7b450282afa12b511ad
 * LIBLFDS: 7.1.1
-* CONCURRENT QUEUE: b276773a1babd702b020a91ea2443985a65bab11
-* BOOST: 1.55
+* CONCURRENT QUEUE: b23e0eac9b7a611bb8142db82789f307f2f0ad1c33
+* BOOST: 1.62
 
 ## Intel Core i5 4590 @3.3GHz
 
