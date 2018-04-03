@@ -32,7 +32,7 @@ Type     |  List  |  Array |  Tree  | Dict S | Dict B | Sort
 M\*LIB   | 552 ms | **256 ms** | 300 ms |  **32 ms** | 688 ms | 1284 ms
 M\*LIB+  |  **136 ms** | **256 ms** | **288 ms** | **32 ms** | **488 ms** | 1276 ms
 G++ STL  | 568 ms | 680 ms | 932 ms | 396 ms | 1076 ms | **760 ms**
-KLIB     | 788 ms | **256 ms** | **212 ms** |  48 ms | 648 ms | 776 ms
+KLIB     | 796 ms | 260 ms | 432 ms |  52 ms | 644 ms | 772 ms
 Qt       | 572 ms | 952 ms | 1052 ms | 324 ms | 840 ms | 812 ms
 GLIB     | 620 ms | 1304 ms | 1516 ms | 260 ms | 752 ms | 1336 ms
 LIBDYNAMIC|   NA  | 1080 ms |  NA   | 116 ms | 652 ms | NA
@@ -41,7 +41,7 @@ FLAT HMAP | NA | NA    |  NA   | 116 ms | 904 ms | NA
 HOPSCOTCH MAP | NA | NA    |  NA   | 68 ms  | 744 ms | NA
 DENSE HMAP| NA | NA |  NA   | 52 ms | 760 ms | NA
 COLLECTIONC|  648 ms | 1452 ms | 676 ms(1)| 12ms(1) | 704ms(1) | 2748 ms 
-TOMMYDS  | 572 ms | 572 ms | 1116 ms | 200 ms | **584 ms**| NA 
+TOMMYDS  | 572 ms | 572 ms | 1116 ms | 200 ms | 584 ms| NA 
 UTHASH   | 536 ms | 852 ms | NA    | 456 ms | 1312 ms | 1296 ms
 QLIBC    | 1.37 s | 3052 ms | 1804 ms | NA | NA      | NA
 Size     | 1E7    | 1E8    | 1E6   | 1E6    | 1E6     | 1E7
