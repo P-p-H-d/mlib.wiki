@@ -29,8 +29,8 @@ Versions used:
 
 Type     |  List  |  Array |  Tree  | Dict S | Dict B | Sort
 ---------|--------|--------|--------|--------|--------|-----
-M\*LIB   | 528 ms | 288 ms | 852 ms |  36 ms | 728 ms | 1276 ms
-M\*LIB+  |  **116 ms** | **256 ms** | 700 ms | **32 ms** | 616 ms | 1276 ms
+M\*LIB   | 552 ms | **256 ms** | 300 ms |  **32 ms** | 688 ms | 1284 ms
+M\*LIB+  |  **136 ms** | **256 ms** | **288 ms** | **32 ms** | **488 ms** | 1276 ms
 G++ STL  | 568 ms | 680 ms | 932 ms | 396 ms | 1076 ms | **760 ms**
 KLIB     | 788 ms | **256 ms** | **212 ms** |  48 ms | 648 ms | 776 ms
 Qt       | 572 ms | 952 ms | 1052 ms | 324 ms | 840 ms | 812 ms
