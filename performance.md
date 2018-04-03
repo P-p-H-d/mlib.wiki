@@ -49,8 +49,8 @@ Size     | 1E7    | 1E8    | 1E6   | 1E6    | 1E6     | 1E7
 Versions used:
 
 * G++: 7.1
-* M\*LIB (m star lib): d3669fab53560a04eef02f524e1bbc58ad86cc0a
-* KLIB: 857b492d494715fd7e08715c697dd8ac6a5b5502
+* M\*LIB (m star lib): d7ece50ed0a42b73d725b7b450282afa12b511ad
+* KLIB: 56eb0a09a4be92471e62d3bb945e444ebd167615
 * Qt 5.3.2
 * Glib: 2.42.1
 * LIBDYNAMIC: 78e0362763af20ab6f9070c4a7dbcc4bd68ad29f
