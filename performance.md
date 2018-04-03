@@ -10,7 +10,7 @@ Type     |   List  |  Array  |   Tree  |  Dict S | Dict B  | Sort
 M\*LIB   | 1840 ms | 592 ms  | 2700 ms |  **148 ms** | 2400 ms | 2868 ms
 M\*LIB+  |  **684 ms** | **580 ms**  | 2364 ms |  152 ms | **1792 ms** | 2980 ms
 G++ STL  | 1988 ms | 1716 ms | 2840 ms | 1036 ms | 2836 ms | **1440 ms**
-KLIB     | 2912 ms | 612 ms  | **596  ms** |  208 ms | 3084 ms | 1584 ms
+KLIB     | 2900 ms | **580 ms**  | **1240  ms** |  208 ms | 3032 ms | 1524 ms
 Qt       | 1932 ms | 3264 ms | 2884 ms |  880 ms | 2604 ms | 1564 ms
 GLIB     | 1616 ms | 3224 ms | 4968 ms |  760 ms | 2084 ms | 3288 ms
 LIBDYNAMIC|   NA   | 2100 ms |  NA     |  380 ms | 1800 ms | NA
@@ -18,9 +18,9 @@ Size     | 1E7     | 1E8     | 1E6     | 1E6     | 1E6     | 1E7
 
 Versions used:
 
-* G++: 6.1
+* G++: 7.1
 * M\*LIB (m star lib): 1919d33602f5e5b46ee270626a34964ebf20726c
-* KLIB: 325683f81164988acfc7a3014cf80d85efc39229
+* KLIB: 56eb0a09a4be92471e62d3bb945e444ebd167615
 * Qt 5.3.2
 * Glib: 2.42.1
 * LIBDYNAMIC: 78e0362763af20ab6f9070c4a7dbcc4bd68ad29f
@@ -65,8 +65,8 @@ Versions used:
 
 Type     |  Queue MPMC  
 ---------|--------
-M\*LIB   | 583 ms 
-M\*LIB+  |  **95 ms** 
+M\*LIB LB   | 583 ms 
+M\*LIB LF  |  **95 ms** 
 LIBLFDS  | 105 ms  
 CONCURRENT QUEUE   | 280 ms 
 BOOST LOCKFREE    | 337 s 
@@ -97,7 +97,8 @@ _Notes:_
 
 * Tree means "Totally Sorted Tree": Red-Black Tree, B-Tree or equivalent.
 * Dict S: Dictionary with 8 bytes type, whereas Dict B: Dictionary with 256 bytes type .
-* M\*LIB+: M\*LIB with mempool option activated (replacing malloc). For queue, it means use of the lock-free queue instead of the classic buffer.
+* M\*LIB+: M\*LIB with mempool option activated (replacing malloc).
+* LB: Lock Based LF: Lock Free.
 * M\*LIB's Dict S used [Open Addressing](https://en.wikipedia.org/wiki/Open_addressing) and M\*LIB's Dict B used [separate chaining](https://en.wikipedia.org/wiki/Hash_table#Separate_chaining). 
 * Qt5 doesn't have a container which is a set offering total ordering. As such, it was QMap which was tested instead.
 * Glib uses its own memory allocator (gslice).
