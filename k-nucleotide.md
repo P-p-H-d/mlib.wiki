@@ -7,11 +7,12 @@ Other code sources are available at the original benchmark page.
 
 Target | secs | factor
 -------|------|--------
-C M*LIB GCC  | 1.975s | x1.00
-Rust #4| 2.402s | x1.21
-C GCC  | 2.598s | x1.31
-C++ G++ #3 | 3.815s| x1.93
-C++ G++ #1 | 5.058 s | x2.56
+C M*LIB GCC  | 1.946s | x1.00
+Rust #4| 2.402s | x1.23
+Rust #6| 2.487s | x1.27
+C GCC  | 2.598s | x1.33
+C++ G++ #3 | 3.815s| x1.96
+C++ G++ #1 | 5.058 s | x2.59
 
 GCC 7.3
 M*LIB b7c86ee01eda29caed26b9443ec24379c0c04b8d
