@@ -7,6 +7,7 @@ Other code sources are available at the original benchmark page.
 
 Target | secs | factor
 -------|------|--------
+C++ G++ #2|1.694s | x0.87
 C M*LIB GCC  | 1.946s | x1.00
 Rust #4| 2.402s | x1.23
 Rust #6| 2.487s | x1.27
