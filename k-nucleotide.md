@@ -1,4 +1,4 @@
-This page is the result at the benchmark described at http://benchmarksgame.alioth.debian.org/u64q/performance.php?test=knucleotide
+This page is the result at the benchmark described at https://benchmarksgame-team.pages.debian.net/benchmarksgame/performance/knucleotide.html
 
 Code source of M*LIB is available in bench/nucleotide directory of the repository.
 Other code sources are available at the original benchmark page.
