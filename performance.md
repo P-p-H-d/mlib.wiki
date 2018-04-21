@@ -325,34 +325,25 @@ String Benchmark
 
 This benchmark is taken from [Bstring benchmark](http://bstring.sourceforge.net/features.html)
 
-This table show the number of operations per second on a core i5 4690K :
+This table show the number of operations per second on a core i5 4690K normalized with the STL:
 
-   Operations    |   GCC STL  |  CBString  |   M\*LIB
------------------|------------|------------|-------------
-Empty Constructor|**3883237520.6**| 51046092.4 | 3879814654.4
-Non-empty ctror  | 40062181.6 | 37571681.3 | **49278916.5**
-Assignement      | 148490720.8|105879336.7 | **432586534.5**
-Extraction       | 860737969.3|857736276.4 | **865184993.8**
-Scan             | 21490547.6 | 35415236.0 | **1946679044.4**
-Concatenation    | 93116390.1 | 95936980.8 | **392972178.4**
-Replace          | 33301388.1 | 25434572.3 | **59704319.8**
+   Operations    |   GCC STL  |  CBString  |   M\*LIB    | LIBSRT | SDS
+-----------------|------------|------------|-------------|--------|------
+empty constructor|100|1,41|109,65|1,07|1,16
+non-empty constructor|100|98,48|129,91|48,29|84,67
+char * assignment|100|75,78|407,18|39,87|56,07
+char extraction|100|106,27|106,06|26,42|106,12
+scan|100|177,14|9637,22|255,8|9638,15
+concatenation|100|97,58|376,49|16,38|46,14
+replace|100|70,43|171,34|NA|NA
 
-The same table but normalized:
-
-   Operations    |   GCC STL  |  CBString  |   M\*LIB
------------------|------------|------------|-------------
-Empty Constructor|**100.0**| 1.1 | 99.9
-Non-empty ctror  | 100.0 | 93.8 | **123.0**
-Assignement      | 100.0 | 71.3 | **291.3**
-Extraction       | 100.0 | 99.6 | **100.0**
-Scan             | 100.0 | 164.8 | **9058.3**
-Concatenation    | 100.0 | 103.0 | **422.0**
-Replace          | 100.0 | 76.3 | **179.3**
 
 Notes: 
 
 * GCC 7.1, 
 * M\*LIB f0c03853f8c1c74ab3c86da66720893654bfeadf
 * Better String f0ff1e808102a42cdc7204a4bb6fe231a24c4546
-* This benchmark is unfair for Better String as operations on constants strings can be optimized very heavily for STL & M\*LIB.
+* LIBSRT 7d3f67ed432342547691309e1a800045e4e4b363
+* SDS 974b5d11f9e17a6659f591bcc07a8bd981acdfd0
+* This benchmark is unfair for Better String µ/ LIBSRT / SDS as operations on constants strings can be optimized very heavily for STL & M\*LIB.
 
