@@ -242,83 +242,26 @@ developed by the author of KLIB.
 It can be found [here](https://github.com/attractivechaos/benchmarks/tree/master/udb).
 More information about the benchmark is available [here](https://attractivechaos.wordpress.com/2008/08/28/comparison-of-hash-table-libraries/).
 
-The M\*lib code used by the benchmark is:
-
-        #include <string.h>
-        #include "benchmark.h"
-        #include "m-dict.h"
-        #include "m-mempool.h"
-        
-        /* NOTE: Using mempool interface is slighty faster */
-        DICT_DEF2(dict_int, int, M_OPLIST_CAT( (MEMPOOL(mpool_int), MEMPOOL_LINKAGE(static)), M_DEFAULT_OPLIST), int, M_DEFAULT_OPLIST)
-        DICT_DEF2(dict_str, const char *, M_OPLIST_CAT ((MEMPOOL(mpool_str), MEMPOOL_LINKAGE(static)), M_CSTR_OPLIST), int, M_DEFAULT_OPLIST)
-        
-        int test_int(int N, const unsigned *data)
-        {
-          int ret;
-          mempool_list_dict_pair_int_init(mpool_int);
-          M_LET(h, DICT_OPLIST(int)) {
-            for (int i = 0; i < N; ++i) {
-              if (dict_int_get (h, data[i]) == NULL) {
-                dict_int_set_at (h, data[i], i);
-              } else {
-                dict_int_remove(h, data[i]);
-              }
-            }
-            ret = (int)dict_int_size(h);
-          }
-          mempool_list_dict_pair_int_clear(mpool_int);  
-          return ret;
-        }
-        int test_str(int N, char * const *data)
-        {
-          int ret;
-          mempool_list_dict_pair_str_init(mpool_str);
-          M_LET(h, DICT_OPLIST(str)) {
-            for (int i = 0; i < N; ++i) {
-              if (dict_str_get (h, data[i]) == NULL) {
-                dict_str_set_at (h, data[i], i);
-              } else {
-                dict_str_remove(h, data[i]);
-              }
-            }
-            ret = (int)dict_str_size(h);
-          }
-          mempool_list_dict_pair_str_clear(mpool_str);
-          return ret;
-        }
-        int main(int argc, char *argv[])
-        {
-          return udb_benchmark(argc, argv, test_int, test_str);
-        }
-
 The results for N=5000000 (default value) for a Core 2 Duo are:
 
 Library|Integer Time|String Time
 -------|------------|-----------
-**mlib/dict_oa**|**0.520** | 3.040
-google_dense|0.660 | 2.800
-khash|0.820 | 2.620
-**mlib/dict**|0.870 | **2.590**
-unordered_map_gcc|1.840 | 3.750
-sgi_hash_map|2.160 | 3.380
-glib_hash|2.580 | 3.040
-google_sparse|2.580 | 6.780
-uthash|2.720 | 3.730
-boost_hash|2.720 | 3.670
-stb_hash|2.840 | 7.990
-stx_btree|3.220 | 14.590
-kbtree|4.000 | 14.740
-sgi_map|7.470 | 14.700
-NP_rbtree|8.810 | 16.080
-glib_tree|14.120 | 18.890
-
-M\*LIB performs also very good on this test.
-
-
-Note:
-
-* Performance of M\*LIB Open Adressing with string has to be investigated further.
+stx_btree|3.160 | 13.620
+mlib-oa|**0.550** | **2.500**
+google_dense|0.610 | 2.690
+stb_hash|2.680 | 7.500
+glib_tree|13.940 | 18.790
+khash|0.800 | 2.580
+mlib|0.850 | 2.560
+uthash|2.710 | 3.670
+boost_hash|2.690 | 3.640
+sgi_map|7.420 | 14.230
+sgi_hash_map|1.930 | 3.340
+unordered_map_gcc|1.710 | 3.470
+NP_rbtree|7.800 | 14.430
+glib_hash|2.540 | 2.970
+google_sparse|2.540 | 6.500
+kbtree|3.880 | 14.660
 
 String Benchmark
 ---------------
