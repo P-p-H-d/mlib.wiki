@@ -7,15 +7,15 @@ Other code sources are available at the original benchmark page.
 
 Target | secs | factor
 -------|------|--------
-C++ G++ #2|1.694s | x0.87
-C M*LIB GCC  | 1.946s | x1.00
-Rust #4| 2.402s | x1.23
-Rust #6| 2.487s | x1.27
-C GCC  | 2.598s | x1.33
-C++ G++ #3 | 3.815s| x1.96
-C++ G++ #1 | 5.058 s | x2.59
+C M*LIB GCC  | 1.309s | x1.00
+C++ G++ #2|1.641s | x1.25
+Rust #4| 2.402s | x1.83
+Rust #6| 2.487s | x1.89
+C GCC  | 2.598s | x1.98
+C++ G++ #3 | 3.815s| x2.91
+C++ G++ #1 | 5.058 s | x3.86
 
 GCC 7.3
-M*LIB b7c86ee01eda29caed26b9443ec24379c0c04b8d
+M*LIB 47a2553356a717ef9236d65300eeab11c9be4247
 
 Due to the low adoption rate of M*LIB, this contribution is not part of the official benchmark. See [here](https://alioth.debian.org/tracker/index.php?func=detail&aid=315927&group_id=100815&atid=413122) for details.
