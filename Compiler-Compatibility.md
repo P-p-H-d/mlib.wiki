@@ -8,8 +8,10 @@ compiler | support
 Linux gcc 4.9 | ok
 Linux gcc 6.1 | ok
 Linux gcc 7.1 | ok
+Linux gcc 8.1 | ok
 Linux clang 3.5 | ok
 Linux clang 4.0 | ok
+Linux clang 6.0 | ok
 Window mingw gcc | ok
 Windows MS CL | **ko**
 Linux Intel ICC 17 |ok
