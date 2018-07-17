@@ -10,16 +10,16 @@ bitset        | bitset     |
 string        | string     | Only char supported
 NA?           | Bounded string |
 vector        | array      |
-list          | NA         | No doubly list available. Use singly or dual-push orintrusive list or deque
+list          | NA         | No doubly list available. Use singly or dual-push or intrusive list or deque
 forward list  | list       | M*LIb lib is backward instead of forward.
 NA            | dual push list | Use STL list
 deque         | deque      | 
 queue         | deque      | Use directly deque or dual push list
 stack         | array      | Use directly array or list or dual push list
 priority queue| prioqueue  |
-set           | set        | Use hash version instead
+set           | B+TREE / rbtree |
 multiset      | NA         | Use set of list
-map           | rbtree     |
+map           | B+TREE / rbtree     |
 multimap      | NA         | Use map of list
 hash_set      | set        | 
 hash_multiset | NA         | Use set of list
