@@ -22,7 +22,7 @@ multiset      | NA         | Use set of list
 map           | B+TREE / rbtree     |
 multimap      | NA         | Use map of list
 hash_set      | set        | 
-hash_multiset | NA         | Use array (compare method not available)
+hash_multiset | NA         | Use array (if you don't need to have equivalent keys adjacent in iteration) or dict of list.
 hash_map      | dict       | 
 hash_multimap | NA         | Use dict of list
 unique_ptr    | NA         | Use plain old pointer instead
