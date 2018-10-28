@@ -38,3 +38,4 @@ NA            | SPSC LF Snapshot |
 NA            | SPMC LF Snapshot |
 NA            | MPMC LF Snapshot |
 NA            | Bounded shared resource |
+NA            | protect |
