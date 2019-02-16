@@ -276,9 +276,9 @@ empty constructor|100|4|3|329|3|335
 non-empty constructor|100|92|42|120|80|97
 char * assignment|100|71|38|383|53|383
 char extraction|100|89|23|100|100|82
-scan|100|194|228|478|503|0
+scan|100|194|228|478|503|NA
 concatenation|100|91|15|321|39|173
-replace|100|73|0|171|0|0
+replace|100|73|0|171|NA|NA
 
 Notes: 
 
