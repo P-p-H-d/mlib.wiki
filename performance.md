@@ -288,5 +288,5 @@ Notes:
 * LIBSRT d4840d7e0b4653baa95beff5c8ddd1b67a919d04
 * SDS 8dc8d6fb373bdc08eb82a72904841998d30b7cf2
 * RAPIDSTRING 273ee53c11d0995042a9b17d59ee9920e14c5cc8
-* This benchmark is unfair for Better String µ/ LIBSRT / SDS as operations on constants strings can be optimized very heavily for STL & M\*LIB.
+* This benchmark may be unfair for Better String µ/ LIBSRT / SDS as operations on constants strings can be optimized very heavily with inline implementation (like STL & M\*LIB).
 
