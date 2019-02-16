@@ -270,23 +270,23 @@ This benchmark is taken from [Bstring benchmark](http://bstring.sourceforge.net/
 
 This table show the number of operations per second on a core i5 4690K normalized with the STL:
 
-   Operations    |   GCC STL  |  CBString  |   M\*LIB    | LIBSRT | SDS
------------------|------------|------------|-------------|--------|------
-empty constructor|100|1,41|109,65|1,07|1,16
-non-empty constructor|100|98,48|129,91|48,29|84,67
-char * assignment|100|75,78|407,18|39,87|56,07
-char extraction|100|106,27|106,06|26,42|106,12
-scan|100|177,14|9637,22|255,8|9638,15
-concatenation|100|97,58|376,49|16,38|46,14
-replace|100|70,43|171,34|NA|NA
-
+   Operations    |   GCC STL  |  CBString  |   LIBSRT    | M\*LIB | SDS  | RAPISTRING
+-----------------|------------|------------|-------------|--------|------|-----------
+empty constructor|100|1|1|103|1|92
+non-empty constructor|100|96|44|121|79|7220
+char * assignment|100|72|38|384|52|388
+char extraction|100|101|25|100|101|101
+scan|100|178|237|9463|9686|0
+concatenation|100|96|16|365|44|242
+replace|100|72|0|169|0|0
 
 Notes: 
 
 * GCC 7.1, 
-* M\*LIB 15566b4b654a5fced164e15bf2243a1cfb632af5
+* M\*LIB b00d6a96554fc13c118c69c7a657f46367801caf
 * Better String f0ff1e808102a42cdc7204a4bb6fe231a24c4546
-* LIBSRT 7d3f67ed432342547691309e1a800045e4e4b363
-* SDS 974b5d11f9e17a6659f591bcc07a8bd981acdfd0
+* LIBSRT d4840d7e0b4653baa95beff5c8ddd1b67a919d04
+* SDS 8dc8d6fb373bdc08eb82a72904841998d30b7cf2
+* RAPIDSTRING 273ee53c11d0995042a9b17d59ee9920e14c5cc8
 * This benchmark is unfair for Better String µ/ LIBSRT / SDS as operations on constants strings can be optimized very heavily for STL & M\*LIB.
 
