@@ -270,7 +270,7 @@ This benchmark is taken from [Bstring benchmark](http://bstring.sourceforge.net/
 
 This table show the number of operations per second on a core i5 4690K normalized with the STL:
 
-   Operations    |   GCC STL  |  CBString  |   LIBSRT    | M\*LIB | SDS  | RAPISTRING
+   Operations    |   GCC STL  |  CBString  |   LIBSRT    | M\*LIB | SDS  | RAPIDSTRING
 -----------------|------------|------------|-------------|--------|------|-----------
 empty constructor|100|4|3|329|3|335
 non-empty constructor|100|92|42|120|80|97
