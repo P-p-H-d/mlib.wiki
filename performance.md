@@ -274,6 +274,7 @@ This table show the number of operations per second on a core i5 4690K normalize
 -----------------|------------|------------|-------------|--------|------|-----------
 empty constructor|100|4|3|329|3|335
 non-empty constructor|100|92|42|120|80|97
+small non-empty constructor|100|26|12|31|22|604
 char * assignment|100|71|38|383|53|383
 char extraction|100|89|23|100|100|82
 scan|100|194|228|478|503|NA
