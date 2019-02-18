@@ -272,14 +272,15 @@ This table show the number of operations per second on a core i5 4690K normalize
 
    Operations    |   GCC STL  |  CBString  |   LIBSRT    | M\*LIB | SDS  | RAPIDSTRING
 -----------------|------------|------------|-------------|--------|------|-----------
-empty constructor|100|4|3|329|3|335
-non-empty constructor|100|92|42|120|80|97
-small non-empty constructor|100|26|12|31|22|604
-char * assignment|100|71|38|383|53|383
-char extraction|100|89|23|100|100|82
-scan|100|194|228|478|503|NA
-concatenation|100|91|15|321|39|173
-replace|100|73|NA|171|NA|NA
+empty constructor|100|7|6|86|6|97
+non-empty constructor|100|91|43|117|79|91
+small non-empty constructor|100|26|12|32|23|419
+char * assignment|100|74|40|313|58|220
+char extraction|100|100|31|100|98|75
+scan|100|196|247|427|466|NA
+concatenation|100|98|18|223|43|159
+replace|100|73|NA|175|NA|NA
+
 
 Notes: 
 
