@@ -284,7 +284,7 @@ replace|100|73|NA|175|NA|NA
 
 Notes: 
 
-* GCC 7.1, 
+* GCC 7.3, 
 * M\*LIB b00d6a96554fc13c118c69c7a657f46367801caf
 * Better String f0ff1e808102a42cdc7204a4bb6fe231a24c4546
 * LIBSRT d4840d7e0b4653baa95beff5c8ddd1b67a919d04
