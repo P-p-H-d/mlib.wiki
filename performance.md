@@ -281,6 +281,14 @@ scan|100|196|247|427|466|NA
 concatenation|100|98|18|223|43|159
 replace|100|73|NA|175|NA|NA
 
+And the master benchmark which consists in creating 2000000 strings based on random integers, concatenating them into a single string and replacing 2 sub-strings in it:
+
+   Library    |   Time 
+--------------|------------
+M\*LIB        | 0.436s
+STL           | 0.516s
+SDS           | 12.07s
+RAPIDSTRING   | 11.87s
 
 Notes: 
 
@@ -288,7 +296,7 @@ Notes:
 * M\*LIB b00d6a96554fc13c118c69c7a657f46367801caf
 * Better String f0ff1e808102a42cdc7204a4bb6fe231a24c4546
 * LIBSRT d4840d7e0b4653baa95beff5c8ddd1b67a919d04
-* SDS 8dc8d6fb373bdc08eb82a72904841998d30b7cf2
-* RAPIDSTRING 273ee53c11d0995042a9b17d59ee9920e14c5cc8
-* This benchmark may be unfair for Better String µ/ LIBSRT / SDS as operations on constants strings can be optimized very heavily with inline implementation (like STL & M\*LIB). It also doesn't evolve small strings.
-
+* SDS 0bb446eb4035b329774e77cf1c2668e3448078c8
+* RAPIDSTRING 2a3ef51e29f37c6dbc62b46c8d39f058689d40c9
+* The operations-benchmark may be unfair for non-inline libraries (like Better String µ/ LIBSRT / SDS) as operations on constants strings can be optimized very heavily with inline implementation (like STL & M\*LIB).
+* Master benchmark counter-performance of SDS & RAPIDSTRING is due to their replace function performance.
