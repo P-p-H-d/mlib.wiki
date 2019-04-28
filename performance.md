@@ -270,16 +270,16 @@ This benchmark is taken from [Bstring benchmark](http://bstring.sourceforge.net/
 
 This table show the number of operations per second on a core i5 4690K normalized with the STL:
 
-   Operations    |   GCC STL  |  CBString  |   LIBSRT    | M\*LIB | SDS  | RAPIDSTRING
------------------|------------|------------|-------------|--------|------|-----------
-empty constructor|100|7|6|86|6|97
-non-empty constructor|100|91|43|117|79|91
-small non-empty constructor|100|26|12|32|23|419
-char * assignment|100|74|40|313|58|220
-char extraction|100|100|31|100|98|75
-scan|100|196|247|427|466|NA
-concatenation|100|98|18|223|43|159
-replace|100|73|NA|175|NA|NA
+   Operations    |   GCC STL  |  CBString  |   LIBSRT    | M\*LIB | SDS  | RAPIDSTRING | GLIB
+-----------------|------------|------------|-------------|--------|------|-------------|-----
+empty constructor|100|13|9|174|10|174|5
+non-empty constructor|100|91|44|108|77|104|39
+small non-empty constructor|100|27|13|450|22|451|11
+char * assignment|100|76|41|303|58|216|47
+char extraction|100|81|30|81|93|81|93
+scan|100|166|226|399|428|NA|428
+concatenation|100|93|16|273|43|165|48
+replace|100|68|NA|162|6|22|NA
 
 And the master benchmark which consists in creating 2000000 strings based on random integers, concatenating them into a single string and replacing 2 sub-strings in it:
 
