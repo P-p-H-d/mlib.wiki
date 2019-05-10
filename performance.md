@@ -285,10 +285,11 @@ And the master benchmark which consists in creating 2000000 strings based on ran
 
    Library    |   Time 
 --------------|------------
-M\*LIB        | 0.436s
-STL           | 0.516s
-SDS           | 12.07s
-RAPIDSTRING   | 11.87s
+M\*LIB        | 0.368s
+STL           | 0.452s
+BSTRLIB       | 0.628s
+SDS           | 9.77s
+RAPIDSTRING   | 10.276s
 
 Notes: 
 
