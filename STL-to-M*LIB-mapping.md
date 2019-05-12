@@ -7,7 +7,7 @@ variant       | variant    |
 array         | NA         | Use plain array
 valarray      | NA         | Not available
 bitset        | bitset     |
-string        | string     | Only char supported
+string        | string     | Only char supported as character
 NA?           | Bounded string |
 vector        | array      |
 list          | NA         | No doubly list available. Use singly or dual-push or intrusive list or deque
