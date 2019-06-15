@@ -20,7 +20,7 @@ multiset      | NA         |                              | Use set of list
 map           | B+TREE     | an associative array fully ordered  | rbtree can be used too.
 multimap      | NA         |                              | Use map of list
 hash_set      | set        | an variable collection of unique elements | 
-hash_multiset | NA         |                              | Use array (if you don't need to have equivalent keys adjacent in iteration) or dict of list.
+hash_multiset | NA         |                              | Use dict of list
 hash_map      | dict       | an associative array associating keys to values | 
 hash_multimap | NA         |                              | Use dict of list
 unique_ptr    | NA         | The unique pointer to an object (own it)| Use plain old pointer instead
