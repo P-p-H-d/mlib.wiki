@@ -7,7 +7,7 @@ variant       | variant    | A type-safe union                               |
 array         | NA         | fixed-size arrays                               | Use plain C array
 valarray      | NA         | Kind of Math vector                             | Use array + algo.
 bitset        | bitset     | fixed-size sequence of N bits                   | M*LIB bitsets are variable
-string        | string     | variable sequence of characters                          | Only char supported as character by M\*LIB
+string        | string     | variable sequence of characters                 | Only char supported as character by M\*LIB
 vector        | array      | a variable collection of elements stored in a continuous way | 
 list          | NA         | a variable collection of non-movable elements   | No doubly list available. Use singly or dual-push or intrusive list or deque
 forward list  | list       | a variable collection of non-movable elements   | M*LIB lib is backward instead of forward.
@@ -15,12 +15,12 @@ deque         | deque      | a variable collection of non-movable elements
 queue         | deque      | a variable collection of elements with FIFO policy | Use directly deque or dual push list
 stack         | array      | a variable collection of elements with LIFO policy |Use directly array or list or dual push list
 priority queue| prioqueue  | a variable collection of elements with priority policy |
-set           | B+TREE / rbtree | a fully ordered variable collection of elements | 
-multiset      | NA         |                              | Use set of list
-map           | B+TREE     | an associative array fully ordered  | rbtree can be used too.
-multimap      | NA         |                              | Use map of list
+set           | B+TREE / rb-tree | a fully ordered variable collection of elements | 
+multiset      | B+TREE     |                              | Use set of list
+map           | B+TREE     | an associative array fully ordered  | rb-tree can be used too.
+multimap      | B+TREE     |                              | Use map of list
 hash_set      | set        | an variable collection of unique elements | 
-hash_multiset | NA         |                              | Use dict of list
+hash_multiset | NA         |                              | Use set of list
 hash_map      | dict       | an associative array associating keys to values | 
 hash_multimap | NA         |                              | Use dict of list
 unique_ptr    | NA         | The unique pointer to an object (own it)| Use plain old pointer instead
