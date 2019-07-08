@@ -16,9 +16,9 @@ queue         | deque      | a variable collection of elements with FIFO policy 
 stack         | array      | a variable collection of elements with LIFO policy |Use directly array or list or dual push list
 priority queue| prioqueue  | a variable collection of elements with priority policy |
 set           | B+TREE / rb-tree | a fully ordered variable collection of elements | 
-multiset      | B+TREE     |                              | Use set of list
+multiset      | B+TREE     |                              |
 map           | B+TREE     | an associative array fully ordered  | rb-tree can be used too.
-multimap      | B+TREE     |                              | Use map of list
+multimap      | B+TREE     |                              |
 hash_set      | set        | an variable collection of unique elements | 
 hash_multiset | NA         |                              | Use set of list
 hash_map      | dict       | an associative array associating keys to values | 
