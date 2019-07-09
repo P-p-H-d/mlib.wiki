@@ -23,16 +23,16 @@ hash_set      | set        | an variable collection of unique elements |
 hash_multiset | NA         |                              | Use set of list
 hash_map      | dict       | an associative array associating keys to values | 
 hash_multimap | NA         |                              | Use dict of list
-unique_ptr    | NA         | The unique pointer to an object (own it)| Use plain old pointer instead
+unique_ptr    | NA         | The unique pointer to an object (owns it)| Use plain old pointer instead
 shared_ptr    | shared_ptr | One of the pointers that owns an object | 
-weak_ptr      | NA         | One of the pointers that has requested temporary accessed to an object | 
+weak_ptr      | NA         | One of the pointers that has requested temporary access to an object | 
 
 
 
 STL           | M*LIB      | Description                                     | Comment
 --------------|------------|-------------------------------------------------|-----------
 NA?           | Bounded string | Bounded string
-NA            | dual push list | List with support of push at both end, but only one pop | Use STL list
+NA            | dual push list | List with push operations at both end, but only one pop operation | Use STL list
 NA            | Stored Hash Dict    | Dict that avoids recomputing heavy hash | Use STL unordered_hash
 NA            | Open Addressing Dict    | Dict that is more cache friendly | Use STL unordered_hash
 NA            | Bounded LB Queue | Communication channel between thread as a queue | NA
