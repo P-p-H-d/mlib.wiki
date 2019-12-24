@@ -2,7 +2,7 @@ STL           | M*LIB      | Description                                     | C
 --------------|------------|-------------------------------------------------|-----------
 pair          | tuple      | A pair of elements (a structure with 2 fields)  |
 tuple         | tuple      | fixed-size ordered list of elements (a structure) | 
-optional      | variant    | optional contained value                        | M\*LIB variant can be empty
+optional      | variant    | optional contained value                        | M\*LIB variant can be empty
 variant       | variant    | A type-safe union                               |
 array         | NA         | fixed-size arrays                               | Use plain C array
 valarray      | NA         | Kind of Math vector                             | Use array + algo.
@@ -10,7 +10,7 @@ bitset        | bitset     | fixed-size sequence of N bits                   | M
 string        | string     | variable sequence of characters                 | Only char supported as character by M\*LIB
 vector        | array      | a variable collection of elements stored in a continuous way | 
 list          | NA         | a variable collection of non-movable elements   | No doubly list available. Use singly or dual-push or intrusive list or deque
-forward list  | list       | a variable collection of non-movable elements   | M*LIB lib is backward instead of forward.
+forward list  | list       | a variable collection of non-movable elements   | M*LIB lib is backward instead of forward.
 deque         | deque      | a variable collection of non-movable elements
 queue         | deque      | a variable collection of elements with FIFO policy | Use directly deque or dual push list
 stack         | array      | a variable collection of elements with LIFO policy |Use directly array or list or dual push list
@@ -19,10 +19,10 @@ set           | B+TREE / rb-tree | a fully ordered variable collection of elemen
 multiset      | B+TREE     |                              |
 map           | B+TREE     | an associative array fully ordered  | rb-tree can be used too.
 multimap      | B+TREE     |                              |
-hash_set      | set        | an variable collection of unique elements | 
-hash_multiset | NA         |                              | Use set of list
-hash_map      | dict       | an associative array associating keys to values | 
-hash_multimap | NA         |                              | Use dict of list
+unordered_set      | set        | an variable collection of unique elements | 
+unordered_multiset | NA         |                              | Use B+TREE
+unordered_map      | dict       | an associative array associating keys to values | 
+unordered_multimap | NA         |                              | Use B+TREE
 unique_ptr    | NA         | The unique pointer to an object (owns it)| Use plain old pointer instead
 shared_ptr    | shared_ptr | One of the pointers that owns an object | 
 weak_ptr      | NA         | One of the pointers that has requested temporary access to an object | 
