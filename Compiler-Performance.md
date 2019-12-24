@@ -1,25 +1,29 @@
-Here are the time taken by different compiler to preprocess the file bench-mlib.c:
+M*LIB V0.3.0:
+-------------
 
-Compiler|Time
---------|-----
-TCC GIT | 0.434s
-CLANG 3.5 | 0.547s
-GCC 7.1 | 0.956s
-GCC 4.9 | 0.987s
-CLANG 4.0| 1.436s
+Here are the time taken by different compiler to build 'bench-mlib.c':
 
-And here are the results of the M\*LIB bench with different compilers:
+  Compiler|Time
+----------|-----
+TCC 0.9.27| 0.4s
+GCC 7.4   | 2.0s
+GCC 8.3   | 2.1s
+GCC 9.2   | 2.4s
+CLANG 6   | 3.7s
+CLANG 7   | 4.4s
 
-BENCH       | GCC 4.9 | CLANG 3.5 | GCC 7.1 | CLANG 4.0 | TCC GIT20180324
-------------|---------|-----------|---------|-----------|----------------
-List        | **1780**    |  1816     | 1820    | 1816      | 2288
-Array       | 1080    |  1092     | **544**     | 1072      | 5964
-RBTree      | 2384    |  2372     | **2352**    | 2552      | 2784
-Dict        | 452     |  624      | **444**     | 468       | 1084
-DictB       | 2256    |  2348     | 2252    | **2212**      | 2716 
-DictOA      | **156**     |  260      | 160     | 160       | 664 
-DictS       | **1796**    |  1840     | 1812    | 1828      | 2444
-Sort        | 2860    |  2916     | 2848    | **2744**      | 4636
-Stable Sort | **1660**    |  1764     | 1728    | 1816      | 3756
+Here are the results of the M\*LIB bench with different compilers:
 
-I don't know what GCC7 does for the array but it seems very effective!
+BENCH   | GCC 7.4| GCC 8.3| GCC 9.2| CLANG 6| CLANG 7| TCC 0.9.27
+--------|--------|--------|--------|--------|--------|-----------
+List    | **751**|767|752|772|830|1184
+Array   | **326**|332|346|616|612|4012
+B+Tree  |458| 452| **445**|455|458|912
+Dict    |265| 256| **253**|263|266|696
+DictBig | **924**|998|989|1010|1011|1383
+DictOA  | **38**| **38**|47|43|44|362
+DictStr | **854**|868|871|877|888|1425
+Sort    | **1679**|1686|1703|1789|1792|2612
+StableS |1117| 1109| **1107**|1162|1159|2481
+
+We can see a regression with GCC 9.
