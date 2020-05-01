@@ -272,20 +272,20 @@ This table show the number of operations per second on a core i5 4690K normalize
 
    Operations    |   GCC STL  |  CBString  |   LIBSRT    | M\*LIB | SDS  | RAPIDSTRING | GLIB
 -----------------|------------|------------|-------------|--------|------|-------------|-----
-empty constructor|100|13|9|174|10|174|5
-non-empty constructor|100|91|44|108|77|104|39
-small non-empty constructor|100|27|13|450|22|451|11
-char * assignment|100|76|41|303|58|216|47
-char extraction|100|81|30|81|93|81|93
-scan|100|166|226|399|428|NA|428
-concatenation|100|93|16|273|43|165|48
-replace|100|68|NA|162|6|22|NA
+empty constructor|100|13|9|**174**|10|**174**|5
+non-empty constructor|100|91|44|**108**|77|104|39
+small non-empty constructor|100|27|13|450|22|**451**|11
+char * assignment|100|76|41|**303**|58|216|47
+char extraction|**100**|81|30|81|93|81|93
+scan|100|166|226|399|**428**|NA|**428**
+concatenation|100|93|16|**273**|43|165|48
+replace|100|68|NA|**162**|6|22|NA
 
 And the master benchmark which consists in creating 2000000 strings based on random integers, concatenating them into a single string and replacing 2 sub-strings in it:
 
    Library    |   Time 
 --------------|------------
-M\*LIB        | 0.368s
+M\*LIB        | **0.368s**
 STL           | 0.452s
 BSTRLIB       | 0.628s
 SDS           | 9.77s
