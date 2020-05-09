@@ -1,10 +1,10 @@
 STL           | M*LIB      | Description                                     | Comment
 --------------|------------|-------------------------------------------------|-----------
 pair          | tuple      | A pair of elements (a structure with 2 fields)  |
-tuple         | tuple      | fixed-size ordered list of elements (a structure) | 
+tuple         | tuple      | fixed-size ordered list of elements (a structure) | M\*LIB defines automatic methods
 optional      | variant    | optional contained value                        | M\*LIB variant can be empty
 variant       | variant    | A type-safe union                               |
-array         | NA         | fixed-size arrays                               | Use plain C array
+array         | NA         | fixed-size arrays                               | Use plain C array?
 valarray      | NA         | Kind of Math vector                             | Use array + algo.
 bitset        | bitset     | fixed-size sequence of N bits                   | M*LIB bitsets are variable
 string        | string     | variable sequence of characters                 | Only char supported as character by M\*LIB
@@ -26,7 +26,7 @@ unordered_multimap | NA         |                              | Use B+TREE
 unique_ptr    | NA         | The unique pointer to an object (owns it)| Use plain old pointer instead
 shared_ptr    | shared_ptr | One of the pointers that owns an object | 
 weak_ptr      | NA         | One of the pointers that has requested temporary access to an object | 
-
+functor       | funcobj    | Function Object | 
 
 
 STL           | M*LIB      | Description                                     | Comment
