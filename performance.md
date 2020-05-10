@@ -3,28 +3,6 @@ Micro Benchmark ([Best of](https://en.wikipedia.org/wiki/Best_of) 3 runs):
 
 Benchmark code is available in bench directory.
 
-## Intel Core 2 Duo T6500 @2.1GHz
-
-Type     |   List  |  Array  |   Tree  |  Dict S | Dict B  | Sort
----------|---------|---------|---------|---------|---------|-----
-M\*LIB   | 1780 ms | 560 ms  | **812 ms** |  **156 ms** | 2272 ms | 2984 ms
-M\*LIB+  |  **680 ms** | **588 ms**  | **812 ms** |  **156 ms** | **1720 ms** | 2992 ms
-G++ STL  | 1988 ms | 1716 ms | 2840 ms | 1036 ms | 2836 ms | **1440 ms**
-KLIB     | 2900 ms | **588 ms**  | 1240  ms |  208 ms | 3032 ms | 1524 ms
-Qt       | 1932 ms | 3264 ms | 2884 ms |  880 ms | 2604 ms | 1564 ms
-GLIB     | 1616 ms | 3224 ms | 4968 ms |  760 ms | 2084 ms | 3288 ms
-LIBDYNAMIC|   NA   | 2100 ms |  NA     |  380 ms | 1800 ms | NA
-Size     | 1E7     | 1E8     | 1E6     | 1E6     | 1E6     | 1E7
-
-Versions used:
-
-* G++: 7.1
-* M\*LIB (m star lib): d7ece50ed0a42b73d725b7b450282afa12b511ad
-* KLIB: 56eb0a09a4be92471e62d3bb945e444ebd167615
-* Qt 5.3.2
-* Glib: 2.42.1
-* LIBDYNAMIC: 78e0362763af20ab6f9070c4a7dbcc4bd68ad29f
-
 ## Intel Core I5 4690K @ 3.5GHz
 
 Type     |  List  |  Array |  Tree  | Dict S | Dict B | Sort
