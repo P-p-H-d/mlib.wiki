@@ -14,7 +14,7 @@ Linux clang 4.0 | ok
 Linux clang 6.0 | ok
 Window mingw gcc | ok
 Windows MS CL 2017 | **ko**
-Windows MS CL 2019 | **partial**
+Windows MS CL 2019 | **ko**
 Linux Intel ICC 17 |ok
 Linux-tcc GIT| ok
 
@@ -22,7 +22,7 @@ Linux-tcc GIT| ok
 NOTES: 
 
 * Variadic macros are not properly supported by Microsoft Visual C++ compiler 2017, resulting in huge incompatibility with M\*LIB. See [here](https://docs.microsoft.com/en-us/cpp/visual-cpp-language-conformance#note_D) or [here](http://stackoverflow.com/questions/5134523/msvc-doesnt-expand-va-args-correctly#5134656). 
-* Latest version (2019) of Visual C++ fixes it providing the options  /experimental:preprocessor (to preprocess correctly the code) and  /Zc:__cplusplus (to detect the correct version of C++) are used to build your program. However, there is still an internal compiler error that is triggered when using snapshots. Everything else works fine and it provides a lot of warnings about wrong number of arguments for macros (this seems too like a compiler fault).
+* First 2019 version of Visual C++ fixes it providing the options  /experimental:preprocessor (to preprocess correctly the code) and  /Zc:__cplusplus (to detect the correct version of C++) are used to build your program. However, there is still an internal compiler error that is triggered when using snapshots. Everything else worked fine and it provided a lot of warnings about wrong number of arguments for macros (this seems too like a compiler fault). However last patchlevel version of the compiler refuses to compile anymore due to broken preprocessing once again.
 * clang may produce a lot of warnings about unused 'static inline' functions. This behavior is considered as a [bug](https://bugs.llvm.org//show_bug.cgi?id=22712) by clang maintainers.
 
 stdatomic
