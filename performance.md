@@ -65,7 +65,6 @@ _Notes:_
 * M\*LIB's Dict S used [Open Addressing](https://en.wikipedia.org/wiki/Open_addressing) and M\*LIB's Dict B used [separate chaining](https://en.wikipedia.org/wiki/Hash_table#Separate_chaining). 
 * Qt5 doesn't have a container which is a set offering total ordering. As such, it was QMap which was tested instead.
 * Glib uses its own memory allocator (gslice).
-* (1) Bench program doesn't return the expected result. Need to be investigated (Results are likely wrong).
 * Tommy DS doesn't have a insert_or_replace function, as such, it is insert alone which is benched (two equal keys can both be appended in the dictionary).
 * QLibC hash functions support only const char pointer as keys.
 
