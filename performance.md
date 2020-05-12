@@ -14,7 +14,7 @@ This produces quite reproducible results.
 
 
 COMPONENT      | VERSION
----------------+-----------------------------------------
+---------------|-----------------------------------------
 CPU            | Intel(R) Core(TM) i5-4690K CPU @ 3.50GHz
 GCC            | 10.1
 M\*LIB         | da0ab5ea987a7ae8753c292a7da3ee44bb96140e
@@ -41,7 +41,7 @@ UTHASH         | 28334219b5327937cb05a593dc2d6ba622ce5bcb
 
 
 Type    |List|  Array   |Tree|  Dict S  |Dict B|        Sort
-----------+----+----------+----+----------+------+------------
+----------|----|----------|----|----------|------|------------
 M*LIB     | 572 ms | 316 ms | 296 ms | 32 ms | 704 ms | 888 ms
 M*LIB+    | 148 ms | 320 ms | 300 ms | 36 ms | 532 ms | 884 ms
 STL    | 616 ms | 772 ms | 1228 ms | 424 ms | 1028 ms | 740 ms
