@@ -13,6 +13,28 @@ and if the average is not greater than 5% than this value.
 This produces quite reproducible results.
 
 
+Type    |List|  Array   |Tree|  Dict S  |Dict B|        Sort
+----------|----|----------|----|----------|------|------------
+M*LIB     | 572 ms | 316 ms | **296 ms** | **32 ms** | 704 ms | 888 ms
+M*LIB+    | **148 ms** | 320 ms | 300 ms | 36 ms | **532 ms** | 884 ms
+STL    | 616 ms | 772 ms | 1228 ms | 424 ms | 1028 ms | **740 ms**
+QT    | 596 ms | 1172 ms | 1300 ms | 456 ms | 840 ms | 816 ms
+GLIB    | 592 ms | 1356 ms | 2056 ms | 424 ms | 728 ms | 1300 ms
+KLIB    | 812 ms | **308 ms** | 436 ms | 56 ms | 756 ms | 784 ms
+CollectionC| 720 ms | 1624 ms | 1284 ms | 452 ms | 1200 ms | 2696 ms
+LIBDYNAMIC | NA | 1092 ms | NA | 120 ms | 676 ms | NA
+TOMMY DS| 624 ms | 752 ms | 1380 ms | 184 ms | 584 ms | NA
+UTHASH| 564 ms | 328 ms | NA | 420 ms | 1276 ms | 1276 ms
+QLIBC TO | 1476 ms | 3196 ms | 1872 ms | NA | NA | NA
+LIBSRT| NA | 2192 ms | NA | NA | NA | 1252 ms
+DENSE HMAP | NA | NA | NA | 48 ms | 804 ms | NA
+FLAT HMAP| NA | NA | NA | 92 ms | 808 ms | NA
+EMILIB | NA | NA | NA | 44 ms | 644 ms | NA
+HOPSCOTCHMAP | NA | NA | NA | 80 ms | 844 ms | NA
+RIGTORP HMAP | NA | NA | NA | 40 ms | 960 ms | NA
+
+The used versions are:
+
 COMPONENT      | VERSION
 ---------------|-----------------------------------------
 CPU            | Intel(R) Core(TM) i5-4690K CPU @ 3.50GHz
@@ -39,26 +61,6 @@ SparsePP       | 5dc50f795b9783ce5778c03b6cad5d1c7d0d29ea
 Tommy DS       | 8a99599168ef7e56276ed3dbdeee40a27b039da7
 UTHASH         | 28334219b5327937cb05a593dc2d6ba622ce5bcb
 
-
-Type    |List|  Array   |Tree|  Dict S  |Dict B|        Sort
-----------|----|----------|----|----------|------|------------
-M*LIB     | 572 ms | 316 ms | **296 ms** | **32 ms** | 704 ms | 888 ms
-M*LIB+    | **148 ms** | 320 ms | 300 ms | 36 ms | **532 ms** | 884 ms
-STL    | 616 ms | 772 ms | 1228 ms | 424 ms | 1028 ms | **740 ms**
-QT    | 596 ms | 1172 ms | 1300 ms | 456 ms | 840 ms | 816 ms
-GLIB    | 592 ms | 1356 ms | 2056 ms | 424 ms | 728 ms | 1300 ms
-KLIB    | 812 ms | **308 ms** | 436 ms | 56 ms | 756 ms | 784 ms
-CollectionC| 720 ms | 1624 ms | 1284 ms | 452 ms | 1200 ms | 2696 ms
-LIBDYNAMIC | NA | 1092 ms | NA | 120 ms | 676 ms | NA
-TOMMY DS| 624 ms | 752 ms | 1380 ms | 184 ms | 584 ms | NA
-UTHASH| 564 ms | 328 ms | NA | 420 ms | 1276 ms | 1276 ms
-QLIBC TO | 1476 ms | 3196 ms | 1872 ms | NA | NA | NA
-LIBSRT| NA | 2192 ms | NA | NA | NA | 1252 ms
-DENSE HMAP | NA | NA | NA | 48 ms | 804 ms | NA
-FLAT HMAP| NA | NA | NA | 92 ms | 808 ms | NA
-EMILIB | NA | NA | NA | 44 ms | 644 ms | NA
-HOPSCOTCHMAP | NA | NA | NA | 80 ms | 844 ms | NA
-RIGTORP HMAP | NA | NA | NA | 40 ms | 960 ms | NA
 
 
 Old results:
