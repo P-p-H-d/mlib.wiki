@@ -6,7 +6,7 @@ Benchmark code is available in bench directory.
 For the following results, the best within 5% has been selected:
 more than 10 tries of the bench have been launch, then
 the selected value is the minimum bound of the longest segments
-of all values wihtin 5%.
+of all values within 5%.
 It is then compared to the average value, and the value is only
 kept if the best within value is lower or equal to the average,
 and if the average is not greater than 5% than this value.
