@@ -1,45 +1,65 @@
-Micro Benchmark ([Best of](https://en.wikipedia.org/wiki/Best_of) 3 runs):
----------------------------------
+Micro Benchmark :
+-----------------
 
 Benchmark code is available in bench directory.
 
-## Intel Core I5 4690K @ 3.5GHz
+For the following results, the best within 5% has been selected:
+more than 100 tries of the bench have been launch, then
+the selected value is the minimum bound of the longest segments
+of all values wihtin 5%.
+It is then compare to the average value, and the value is only
+kept if the best within value is lower or equal to the average,
+and if the average is not greater than 5% than this value.
+This produces quite reproducible results.
 
-Type     |  List  |  Array |  Tree  | Dict S | Dict B | Sort
----------|--------|--------|--------|--------|--------|-----
-M\*LIB   | 552 ms | **256 ms** | 300 ms |  **32 ms** | 688 ms | 1284 ms
-M\*LIB+  |  **136 ms** | **256 ms** | **288 ms** | **32 ms** | **488 ms** | 1276 ms
-G++ STL  | 568 ms | 680 ms | 932 ms | 396 ms | 1076 ms | **760 ms**
-KLIB     | 796 ms | 260 ms | 432 ms |  52 ms | 644 ms | 772 ms
-Qt       | 572 ms | 952 ms | 1052 ms | 324 ms | 840 ms | 812 ms
-GLIB     | 620 ms | 1304 ms | 1516 ms | 260 ms | 752 ms | 1336 ms
-LIBDYNAMIC|   NA  | 1080 ms |  NA   | 116 ms | 652 ms | NA
-SPARSEPP |   NA   | NA     |  NA   | 184 ms | 1204 ms | NA
-FLAT HMAP | NA | NA    |  NA   | 116 ms | 904 ms | NA
-HOPSCOTCH MAP | NA | NA    |  NA   | 68 ms  | 744 ms | NA
-DENSE HMAP| NA | NA |  NA   | 52 ms | 760 ms | NA
-COLLECTIONC|  756 ms | 1596 ms |1548 ms | 360 ms | 1088 ms | 3204 ms
-TOMMYDS  | 572 ms | 572 ms | 1116 ms | 200 ms | 584 ms| NA 
-UTHASH   | 536 ms | 852 ms | NA    | 456 ms | 1312 ms | 1296 ms
-QLIBC    | 1.37 s | 3052 ms | 1804 ms | NA | NA      | NA
-Size     | 1E7    | 1E8    | 1E6   | 1E6    | 1E6     | 1E7
 
-Versions used:
+COMPONENT      | VERSION
+---------------+-----------------------------------------
+CPU            | Intel(R) Core(TM) i5-4690K CPU @ 3.50GHz
+GCC            | 10.1
+M\*LIB         | da0ab5ea987a7ae8753c292a7da3ee44bb96140e
+Qt             | 5.7.1
+GLIB           | 2.50.3
+KLIB           | 928581a78413bed4efa956731b35b18a638f20f3
+CollectionsC   | 775447bfa379417382b2db8454f19039f4d3deb4
+ConcurrentQueue| 38e6a6f0185a98c3aaf2a95aa109ba041221d527
+Emilib         | 0d90f4c0cd44813f6898b417bf3f4ef574a5b136
+Flast HMAP     | 2c4687431f978f02a3780e24b8b701d22aa32d9c
+Rigtorp HMAP   | 2f91f0cf97e9a5b6881a8cdf37bf5fbd470b3ee6
+Hopscotch HMAP | 59e03db96365fa22de26729a412d632e0b06df3b
+LibCollections | c259a9a781fa03a4a02b6b7d5118fd202574c347
+LibDynamic     | d680409177b23ee649c0521c4a1ef647478c1f2f
+LibSRT         | e3c8a7091f42dbb3a055252bee6bccb171a6eddc
+LibLFDS        | 7.1.1
+QLIBC          | 25d5f5ce44ec4c863edbeaecdcb4d3c05dcf3aa7
+RapidString    | 2a3ef51e29f37c6dbc62b46c8d39f058689d40c9
+SDS            | fb463145c9c245636feb28b5aac0fc897e16f67e
+Dense HMAP     | f93c0c69e959c1c77611d0ba8d107aa971338811
+SparsePP       | 5dc50f795b9783ce5778c03b6cad5d1c7d0d29ea
+Tommy DS       | 8a99599168ef7e56276ed3dbdeee40a27b039da7
+UTHASH         | 28334219b5327937cb05a593dc2d6ba622ce5bcb
 
-* G++: 7.1
-* M\*LIB (m star lib): d7ece50ed0a42b73d725b7b450282afa12b511ad
-* KLIB: 56eb0a09a4be92471e62d3bb945e444ebd167615
-* Qt 5.3.2
-* Glib: 2.42.1
-* LIBDYNAMIC: 78e0362763af20ab6f9070c4a7dbcc4bd68ad29f
-* SPARSEPP: 42ea9cccc00d101ebf9d3ff19ccfc479263d2e61
-* Flat Hash Map: 2ceada9f7fb5c6d808e33546882fc63662e10e79
-* Hopscotch Map: 0f3e23e07488dfad685e747ed32a69ecdcd39f85
-* CollectionsC: c51e17802ed4510a7cc6bf1918a61e36b57e3d51
-* Tommy DS: 853695fae0467d61e9fa15f3747aafdbd987328c
-* UTHASH : 30eb2ea184e369febebf147594b4ded432d21a5e
-* QLIBC: 03a8ce035391adf88d6d755f9a26967c16a1a567
-* GOOGLE DENSE HASH MAP/SPARSE HASH MAP: 4cb924025b8c622d1a1e11f4c1e9db15410c75fb
+
+Type    |List|  Array   |Tree|  Dict S  |Dict B|        Sort
+----------+----+----------+----+----------+------+------------
+M*LIB     | 572 ms | 316 ms | 296 ms | 32 ms | 704 ms | 888 ms
+M*LIB+    | 148 ms | 320 ms | 300 ms | 36 ms | 532 ms | 884 ms
+STL    | 616 ms | 772 ms | 1228 ms | 424 ms | 1028 ms | 740 ms
+QT    | 596 ms | 1172 ms | 1300 ms | 456 ms | 840 ms | 816 ms
+GLIB    | 592 ms | 1356 ms | 2056 ms | 424 ms | 728 ms | 1300 ms
+KLIB    | 812 ms | 308 ms | 436 ms | 56 ms | 756 ms | 784 ms
+CollectionC| 720 ms | 1624 ms | 1284 ms | 452 ms | 1200 ms | 2696 ms
+LIBDYNAMIC | NA | 1092 ms | NA | 120 ms | 676 ms | NA
+TOMMY DS| 624 ms | 752 ms | 1380 ms | 184 ms | 584 ms | NA
+UTHASH| 564 ms | 328 ms | NA | 420 ms | 1276 ms | 1276 ms
+QLIBC TO | 1476 ms | 3196 ms | 1872 ms | NA | NA | NA
+LIBSRT| NA | 2192 ms | NA | NA | NA | 1252 ms
+DENSE HMAP | NA | NA | NA | 48 ms | 804 ms | NA
+FLAT HMAP| NA | NA | NA | 92 ms | 808 ms | NA
+EMILIB | NA | NA | NA | 44 ms | 644 ms | NA
+HOPSCOTCHMAP | NA | NA | NA | 80 ms | 844 ms | NA
+RIGTORP HMAP | NA | NA | NA | 40 ms | 960 ms | NA
+
 
 Type     |  Queue MPMC  
 ---------|--------
