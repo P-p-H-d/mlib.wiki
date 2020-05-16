@@ -12,7 +12,7 @@ of all values within 5%.
 Type    |List|  Array   |Tree|  Dict S  |Dict B|        Sort
 ----------|----|----------|----|----------|------|------------
 M*LIB     | 572 ms | **312 ms** | **296 ms** | **32 ms** | 704 ms | 888 ms
-M*LIB+    | **148 ms** | **316 ms** | 300 ms | 36 ms | **532 ms** | 884 ms
+M*LIB+    | **148 ms** | 316 ms | 300 ms | 36 ms | **532 ms** | 884 ms
 STL    | 616 ms | 772 ms | 1228 ms | 424 ms | 1028 ms | **740 ms**
 QT    | 596 ms | 1172 ms | 1300 ms | 456 ms | 840 ms | 816 ms
 GLIB    | 592 ms | 1356 ms | 2056 ms | 424 ms | 728 ms | 1300 ms
