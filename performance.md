@@ -120,10 +120,10 @@ Let's compare the timings (gcc -O2 -march=native)
 
 Code|Time
 ----|----
-classic C|1972ms
-M\*Lib|1972ms
+classic C|856ms
+M\*Lib|604ms
 
-Both timings are ***identical***! However M\*Lib performs much more work with the data (the push\_back operator may realloc the data if needed). How is it possible?
+M\*LIB timing is even ***faster***! And M\*Lib performs much more work with the data (the push\_back operator may realloc the data if needed). How is it possible?
 
 Let's deep into the generated code. For the classic version:
 
@@ -162,9 +162,10 @@ This is a fair and simple translation of the C code: the inner loop is simple an
 	jne	.L2
 	call	free
 
-Despite having ***a lot*** more of codes (due to the push_back operator checking that it doesn't have to realloc the array to be able to push the data), all this code have been ***optimized out*** by the compiler!
+Despite having ***a lot*** more of codes (due to the push_back operator checking that it doesn't have to realloc the array to be able to push the data), all this code have been ***optimized out*** by the compiler! The inner loop have been translated into a simple and efficient version **with** a nice optimization that explains the timing difference. 
 
-The inner loop have been translated into a simple and efficient version. Simple enough to be at a point where CPU can execute both versions at similar speeds for x86-64 CPU!
+There is no doubt however that the naive version can be as fast as the M\*LIB one with a little rework of the original C code.
+
 
 
 Mempool benchmark
