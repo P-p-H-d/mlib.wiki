@@ -133,7 +133,7 @@ Let's deep into the generated code. For the classic version:
 	leaq	2994003(%rax), %rdx
 	.p2align 4,,10
 	.p2align 3
-.L11:
+       .L11:
 	movb	$-1, (%rax)
 	addq	$3, %rax
 	movb	$0, -2(%rax)
@@ -152,7 +152,7 @@ This is a fair and simple translation of the C code: the inner loop is simple an
 	xorl	%eax, %eax
 	.p2align 4,,10
 	.p2align 3
-.L2:
+        .L2:
 	leaq	(%rdi,%rax), %rdx
 	movl	$255, %ecx
 	addq	$3, %rax
