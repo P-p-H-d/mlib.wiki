@@ -129,45 +129,43 @@ Let's deep into the generated code. For the classic version:
 
 	movl	$2994003, %edi
 	call	malloc
-	leaq	2994003(%rax), %rcx
-	movq	%rax, %rdx
-	.L18:
-	movb	$-1, (%rdx)
-	addq	$3, %rdx
-	movb	$0, -2(%rdx)
-	movb	$0, -1(%rdx)
-	cmpq	%rcx, %rdx
-	jne	.L18
 	movq	%rax, %rdi
+	leaq	2994003(%rax), %rdx
+	.p2align 4,,10
+	.p2align 3
+.L11:
+	movb	$-1, (%rax)
+	addq	$3, %rax
+	movb	$0, -2(%rax)
+	movb	$0, -1(%rax)
+	cmpq	%rdx, %rax
+	jne	.L11
 	call	free
 
 This is a fair and simple translation of the C code: the inner loop is simple and efficient. Now let's look for the M\_*lib version:
 
-	xorl	%edi, %edi
-	movl	$2994003, %esi
-	call	realloc
-	testq	%rax, %rax
-	je	.L2
-	xorl	%ecx, %ecx
-	.L3:
-	leaq	(%rcx,%rcx,2), %rdx
-	addq	$1, %rcx
-	addq	%rax, %rdx
-	je	.L4
-	movb	$-1, (%rdx)
-	movb	$0, 1(%rdx)
-	movb	$0, 2(%rdx)
-	.L4:
-	cmpq	$998001, %rcx
-	jne	.L3
+	movl	$2994003, %edi
+	call	malloc
 	movq	%rax, %rdi
+	testq	%rax, %rax
+	je	.L9
+	xorl	%eax, %eax
+	.p2align 4,,10
+	.p2align 3
+.L2:
+	leaq	(%rdi,%rax), %rdx
+	movl	$255, %ecx
+	addq	$3, %rax
+	movw	%cx, (%rdx)
+	movb	$0, 2(%rdx)
+	cmpq	$2994003, %rax
+	jne	.L2
 	call	free
 
 Despite having ***a lot*** more of codes (due to the push_back operator checking that it doesn't have to realloc the array to be able to push the data), all this code have been ***optimized out*** by the compiler!
 
-The inner loop have been translated into a simple and efficient version. Not as simple as the pure array version, but simple enough to be at a point where CPU can execute both versions at similar speeds for x86-64 CPU!
+The inner loop have been translated into a simple and efficient version. Simple enough to be at a point where CPU can execute both versions at similar speeds for x86-64 CPU!
 
-There is only one instruction I found suspicious: the je .L4 (I don't know what it is for. It seems like a nop operation in this context as %rdx can't be null).
 
 Mempool benchmark
 -------------------
