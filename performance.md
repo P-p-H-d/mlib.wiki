@@ -29,6 +29,18 @@ EMILIB | NA | NA | NA | 44 ms | 644 ms | NA
 HOPSCOTCHMAP | NA | NA | NA | 80 ms | 844 ms | NA
 RIGTORP HMAP | NA | NA | NA | 40 ms | 960 ms | NA
 
+For theses results, the best one of 3 tries was kept:
+
+Type     |  Queue MPMC  
+---------|--------
+M\*LIB CONCURRENT | 579 ms 
+M\*LIB BUFFER     | 375 ms
+M\*LIB MPMC Q     |  36 ms
+LIBLFDS MPMC      |  83 ms
+CONCURRENT QUEUE  | 279 ms
+BOOST LOCK FREE   | 338 ms
+
+
 The used versions are:
 
 COMPONENT      | VERSION
@@ -56,37 +68,22 @@ Dense HMAP     | f93c0c69e959c1c77611d0ba8d107aa971338811
 SparsePP       | 5dc50f795b9783ce5778c03b6cad5d1c7d0d29ea
 Tommy DS       | 8a99599168ef7e56276ed3dbdeee40a27b039da7
 UTHASH         | 28334219b5327937cb05a593dc2d6ba622ce5bcb
+BOOST          | 1.62
 
-
-
-Old results:
-
-Type     |  Queue MPMC  
----------|--------
-M\*LIB LB   | 384 ms 
-M\*LIB LF  |  **92 ms** 
-LIBLFDS  | 105 ms  
-CONCURRENT QUEUE   | 280 ms 
-BOOST LOCKFREE    | 348 s 
-Size     | 1E6    
-
-* G++: 7.3
-* M\*LIB (m star lib): d7ece50ed0a42b73d725b7b450282afa12b511ad
-* LIBLFDS: 7.1.1
-* CONCURRENT QUEUE: b23e0eac9b7a611bb8142db82789f307f2f0ad1c33
-* BOOST: 1.62
 
 _Notes:_
 
-* Tree means "Totally Sorted Tree": Red-Black Tree, B-Tree or equivalent.
-* Dict S: Dictionary with 8 bytes type, whereas Dict B: Dictionary with 256 bytes type .
+* Tree means "Totally Sorted Tree": Red-Black Tree, AVL Tree, B-Tree or equivalent.
+* Dict S: Dictionary with 8 bytes type,
+* Dict B: Dictionary with 256 bytes type .
 * M\*LIB+: M\*LIB with mempool option activated (replacing malloc).
-* LB: Lock Based LF: Lock Free.
-* M\*LIB's Dict S used [Open Addressing](https://en.wikipedia.org/wiki/Open_addressing) and M\*LIB's Dict B used [separate chaining](https://en.wikipedia.org/wiki/Hash_table#Separate_chaining). 
-* Qt5 doesn't have a container which is a set offering total ordering. As such, it was QMap which was tested instead.
+* M\*LIB's Dict S used [Open Addressing](https://en.wikipedia.org/wiki/Open_addressing)
+* M\*LIB's Dict B used [separate chaining](https://en.wikipedia.org/wiki/Hash_table#Separate_chaining). 
+* Qt5 doesn't have a container that is a set offering total ordering. As such, it was QMap which was tested instead.
 * Glib uses its own memory allocator (gslice).
-* Tommy DS doesn't have a insert_or_replace function, as such, it is insert alone which is benched (two equal keys can both be appended in the dictionary).
+* Tommy DS doesn't have a insert_or_replace function, as such, it is insert alone which is benched (two equal keys can both be appended in the dictionary), which is faster.
 * QLibC hash functions support only const char pointer as keys.
+
 
 Code generation analysis:
 ---------------------------------
