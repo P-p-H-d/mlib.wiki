@@ -216,26 +216,24 @@ developed by the author of KLIB.
 It can be found [here](https://github.com/attractivechaos/benchmarks/tree/master/udb).
 More information about the benchmark is available [here](https://attractivechaos.wordpress.com/2008/08/28/comparison-of-hash-table-libraries/).
 
-The results for N=5000000 (default value) for a Core 2 Duo are:
+The results for N=5000000 (default value) for a i5-4690K are:
 
-Library|Integer Time|String Time
--------|------------|-----------
-stx_btree|3.160 | 13.620
-mlib-oa|**0.550** | **2.500**
-google_dense|0.610 | 2.690
-stb_hash|2.680 | 7.500
-glib_tree|13.940 | 18.790
-khash|0.800 | 2.580
-mlib|0.850 | 2.560
-uthash|2.710 | 3.670
-boost_hash|2.690 | 3.640
-sgi_map|7.420 | 14.230
-sgi_hash_map|1.930 | 3.340
-unordered_map_gcc|1.710 | 3.470
-NP_rbtree|7.800 | 14.430
-glib_hash|2.540 | 2.970
-google_sparse|2.540 | 6.500
-kbtree|3.880 | 14.660
+LIBRARY | INT TIME | STR TIME
+google_dense|0.220 | 1.110
+mlib-oa|**0.150** | 0.870
+sgi_map|2.820 | 6.880
+boost_hash|1.230 | 1.640
+uthash|1.160 | 1.520
+unordered_map_gcc|0.700 | 1.300
+khash|0.170 | 0.680
+NP_rbtree|2.790 | 5.310
+glib_hash|0.960 | 1.050
+mlib|0.280 | **0.610**
+stx_btree|1.230 | 4.440
+kbtree|1.490 | 4.900
+glib_tree|5.280 | 6.240
+sgi_hash_map|0.860 | 1.380
+google_sparse|0.670 | 2.010
 
 String Benchmark
 ---------------
