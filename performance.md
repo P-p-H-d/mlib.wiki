@@ -219,6 +219,7 @@ More information about the benchmark is available [here](https://attractivechaos
 The results for N=5000000 (default value) for a i5-4690K are:
 
 LIBRARY | INT TIME | STR TIME
+--------|----------|----------
 google_dense|0.220 | 1.110
 mlib-oa|**0.150** | 0.870
 sgi_map|2.820 | 6.880
