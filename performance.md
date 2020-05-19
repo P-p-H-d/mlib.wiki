@@ -208,10 +208,10 @@ with use of M\*LIB mempool allocators on a core 2 duo:
  
 M\*LIB performs very good on this test.
 
-UDP Benchmark
+UDB Benchmark
 ---------------
 
-UDP Benchmark is an integer / string benchmark for associated arrays (hash tables, Red/Black Tree, etc.)
+UDB Benchmark is an integer / string benchmark for associated arrays (hash tables, Red/Black Tree, etc.)
 developed by the author of KLIB.
 It can be found [here](https://github.com/attractivechaos/benchmarks/tree/master/udb).
 More information about the benchmark is available [here](https://attractivechaos.wordpress.com/2008/08/28/comparison-of-hash-table-libraries/).
