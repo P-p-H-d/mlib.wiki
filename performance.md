@@ -35,7 +35,7 @@ Type     |  Queue MPMC
 ---------|--------
 M\*LIB CONCURRENT | 579 ms 
 M\*LIB BUFFER     | 375 ms
-M\*LIB MPMC Q     |  36 ms
+M\*LIB MPMC Q     |  **36 ms**
 LIBLFDS MPMC      |  83 ms
 CONCURRENT QUEUE  | 279 ms
 BOOST LOCK FREE   | 338 ms
@@ -131,9 +131,7 @@ Let's deep into the generated code. For the classic version:
 	call	malloc
 	movq	%rax, %rdi
 	leaq	2994003(%rax), %rdx
-	.p2align 4,,10
-	.p2align 3
-       .L11:
+	.L11:
 	movb	$-1, (%rax)
 	addq	$3, %rax
 	movb	$0, -2(%rax)
@@ -150,9 +148,7 @@ This is a fair and simple translation of the C code: the inner loop is simple an
 	testq	%rax, %rax
 	je	.L9
 	xorl	%eax, %eax
-	.p2align 4,,10
-	.p2align 3
-        .L2:
+	.L2:
 	leaq	(%rdi,%rax), %rdx
 	movl	$255, %ecx
 	addq	$3, %rax
@@ -162,9 +158,9 @@ This is a fair and simple translation of the C code: the inner loop is simple an
 	jne	.L2
 	call	free
 
-Despite having ***a lot*** more of codes (due to the push_back operator checking that it doesn't have to realloc the array to be able to push the data), all this code have been ***optimized out*** by the compiler! The inner loop have been translated into a simple and efficient version **with** a nice optimization that explains the timing difference. 
+Despite having ***a lot*** more of codes (due to the push_back operator checking that it doesn't have to realloc the array to be able to push the data), all this code have been ***optimized out*** by the compiler! The inner loop have been translated into a simple and efficient version **with** a nice optimization that is not present in the naive version that explains the timing difference. 
 
-There is no doubt however that the naive version can be as fast as the M\*LIB one with a little rework of the original C code.
+There is no doubt however that the naive version can be as fast as the M\*LIB one with a little rework of the original C code. However, there is no doubt however than using M\*LIB is as fast as plain array.
 
 
 
