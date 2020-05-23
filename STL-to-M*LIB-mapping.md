@@ -44,3 +44,6 @@ NA            | SPMC LF Snapshot | Communication channel between thread as a sna
 NA            | MPMC LF Snapshot |Communication channel between thread as a snapshot | NA
 NA            | Bounded shared resource | Shared Access to a limited pool of resources | NA
 NA            | Concurrent<> | Meta container to build thread safe container | NA
+
+Note: There is no Dualy (non intrusive) linked list due to the low interest of this container compared to others. In every scenario I know, it is better (memory consumption, performance and/or easy to use) to use another container than this one.
+
