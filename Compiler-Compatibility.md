@@ -9,9 +9,15 @@ Linux gcc 4.9 | ok
 Linux gcc 6.1 | ok
 Linux gcc 7.1 | ok
 Linux gcc 8.1 | ok
+Linux gcc 9.1 | ok
+Linux gcc 10.1 | ok
 Linux clang 3.5 | ok
 Linux clang 4.0 | ok
 Linux clang 6.0 | ok
+Linux clang 7.0 | ok
+Linux clang 8.0 | ok
+Linux clang 9.0 | ok
+MacOS clang 10.0 | ok
 Window mingw gcc | ok
 Windows MS CL 2017 | **ko**
 Windows MS CL 2019 | **partial**
@@ -22,7 +28,7 @@ Linux-tcc GIT| ok
 NOTES: 
 
 * Variadic macros are not properly supported by Microsoft Visual C++ compiler 2017, resulting in huge incompatibility with M\*LIB. See [here](https://docs.microsoft.com/en-us/cpp/visual-cpp-language-conformance#note_D) or [here](http://stackoverflow.com/questions/5134523/msvc-doesnt-expand-va-args-correctly#5134656). 
-* Visual C++ 2019 version 16.6 fixes it providing the options  /Zc:preprocessor (to preprocess correctly the code) and  /Zc:__cplusplus (to detect the correct version of C++) are used to build your program. However, there is still an internal compiler error that is triggered when using snapshots. An incorrect expansion of tuples has also been detected (under investigation).
+* Microsoft Visual C++ 2019 version 16.6 fixes it by  providing the options /Zc:preprocessor (to preprocess correctly the code) and  /Zc:__cplusplus (to detect the correct version of C++) are used to build your program. However, there is still an internal compiler error that is triggered when using snapshots. An incorrect expansion of (complicated) tuples has also been detected (under investigation).
 * clang may produce a lot of warnings about unused 'static inline' functions. This behavior is considered as a [bug](https://bugs.llvm.org//show_bug.cgi?id=22712) by clang maintainers.
 
 stdatomic
@@ -49,4 +55,4 @@ NOTE: GCC 4.9 STL has a bug in its atomic implementation which makes atomic_int 
 C++ compatibility
 ------------------
 
-M\*Lib shall be compatible with C++ compiler.
+M\*Lib shall be compatible with C++ compiler provided they supported at least C++11
