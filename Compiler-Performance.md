@@ -17,7 +17,9 @@ CLANG 8   | 2.74s
 CLANG 4   | 2.8s
 
 
-*** OUTDATED ***
+M*LIB V0.3.0:
+-------------
+
 Here are the results of the M\*LIB bench with different compilers:
 
 BENCH   | GCC 7.4| GCC 8.3| GCC 9.2| CLANG 6| CLANG 7| TCC 0.9.27
