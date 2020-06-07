@@ -33,13 +33,13 @@ For theses results, the best one of 3 tries was kept:
 
 Type     |  Queue MPMC  
 ---------|--------
-M\*LIB CONCURRENT | 579 ms 
+M\*LIB CONCURRENT+DEQUEUE | 579 ms 
 M\*LIB BUFFER     | 375 ms
-M\*LIB MPMC Q     |  **36 ms**
+M\*LIB MPMC Queue     |  **36 ms**
 LIBLFDS MPMC      |  83 ms
 CONCURRENT QUEUE  | 279 ms
 BOOST LOCK FREE   | 338 ms
-RIGTORP MPMC Q    | 225 ms
+RIGTORP MPMC Queue    | 225 ms
 
 
 The used versions are:
