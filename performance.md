@@ -39,6 +39,7 @@ M\*LIB MPMC Q     |  **36 ms**
 LIBLFDS MPMC      |  83 ms
 CONCURRENT QUEUE  | 279 ms
 BOOST LOCK FREE   | 338 ms
+RIGTORP MPMC Q    | 225 ms
 
 
 The used versions are:
@@ -56,6 +57,7 @@ ConcurrentQueue| 38e6a6f0185a98c3aaf2a95aa109ba041221d527
 Emilib         | 0d90f4c0cd44813f6898b417bf3f4ef574a5b136
 Flast HMAP     | 2c4687431f978f02a3780e24b8b701d22aa32d9c
 Rigtorp HMAP   | 2f91f0cf97e9a5b6881a8cdf37bf5fbd470b3ee6
+Rigtorp MPMC Q | b74a9f06469ec268b82eca3b5fe28dd58f312d06
 Hopscotch HMAP | 59e03db96365fa22de26729a412d632e0b06df3b
 LibCollections | c259a9a781fa03a4a02b6b7d5118fd202574c347
 LibDynamic     | d680409177b23ee649c0521c4a1ef647478c1f2f
