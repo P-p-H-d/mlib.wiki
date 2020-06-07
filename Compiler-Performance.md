@@ -1,7 +1,7 @@
 M*LIB V0.4.0:
 -------------
 
-Here are the time taken by different compiler to build 'bench-mlib.c':
+Here are the time taken by different compiler to build 'bench-mlib.c' without optimization:
 
   Compiler|Time
 ----------|-----
