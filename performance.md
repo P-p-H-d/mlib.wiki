@@ -23,6 +23,7 @@ TOMMY DS| 624 ms | 752 ms | 1380 ms | 184 ms | 584 ms | NA
 UTHASH| 564 ms | 328 ms | NA | 420 ms | 1276 ms | 1276 ms
 QLIBC TO | 1476 ms | 3196 ms | 1872 ms | NA | NA | NA
 LIBSRT| NA | 2192 ms | NA | NA | NA | 1252 ms
+CMC | NA | 872 ms | 1404 ms | 328 ms | NA | NA
 DENSE HMAP | NA | NA | NA | 48 ms | 804 ms | NA
 FLAT HMAP| NA | NA | NA | 92 ms | 808 ms | NA
 EMILIB | NA | NA | NA | 44 ms | 644 ms | NA
@@ -71,6 +72,7 @@ SparsePP       | 5dc50f795b9783ce5778c03b6cad5d1c7d0d29ea
 Tommy DS       | 8a99599168ef7e56276ed3dbdeee40a27b039da7
 UTHASH         | 28334219b5327937cb05a593dc2d6ba622ce5bcb
 BOOST          | 1.62
+C Macro Collections | v0.23.1
 
 
 _Notes:_
