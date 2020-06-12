@@ -27,7 +27,7 @@ unique_ptr    | NA         | The unique pointer to an object (owns it)| Use plai
 shared_ptr    | shared_ptr | One of the pointers that owns an object | 
 weak_ptr      | NA         | One of the pointers that has requested temporary access to an object | 
 functor       | funcobj    | Function Object | 
-
+algorithm     | algo       | Different algorithms on containers |
 
 STL           | M*LIB      | Description                                     | Comment
 --------------|------------|-------------------------------------------------|-----------
