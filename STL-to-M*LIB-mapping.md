@@ -26,8 +26,9 @@ unordered_multimap | NA         |                              | Use B+TREE
 unique_ptr    | NA         | The unique pointer to an object (owns it)| Use plain old pointer instead
 shared_ptr    | shared_ptr | One of the pointers that owns an object | 
 weak_ptr      | NA         | One of the pointers that has requested temporary access to an object | 
-functor       | funcobj    | Function Object | 
+functional    | funcobj    | Function Object (functor) | 
 algorithm     | algo       | Different algorithms on containers |
+initializer_list | NA      | List at compile time for initialization | INIT\_WITH method can be used instead.
 
 STL           | M*LIB      | Description                                     | Comment
 --------------|------------|-------------------------------------------------|-----------
