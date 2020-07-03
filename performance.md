@@ -1,5 +1,5 @@
-Micro Benchmark :
------------------
+C/C++ container library benchmark :
+-----------------------------------
 
 Benchmark code is available in bench directory.
 
