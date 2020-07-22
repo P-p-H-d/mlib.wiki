@@ -19,8 +19,10 @@ Linux clang 8.0 | ok
 Linux clang 9.0 | ok
 MacOS clang 10.0 | ok
 Window mingw gcc | ok
+Window msys gcc | ok
 Windows MS CL 2017 | **ko**
 Windows MS CL 2019 | **partial**
+Window clang 10.0 | ok
 Linux Intel ICC 17 |ok
 Linux-tcc GIT| ok
 
