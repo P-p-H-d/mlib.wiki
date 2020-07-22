@@ -28,7 +28,7 @@ Linux-tcc GIT| ok
 NOTES: 
 
 * Variadic macros are not properly supported by Microsoft Visual C++ compiler 2017, resulting in huge incompatibility with M\*LIB. See [here](https://docs.microsoft.com/en-us/cpp/visual-cpp-language-conformance#note_D) or [here](http://stackoverflow.com/questions/5134523/msvc-doesnt-expand-va-args-correctly#5134656). 
-* Microsoft Visual C++ 2019 version 16.6 fixes it by  providing the options /Zc:preprocessor (to preprocess correctly the code) and  /Zc:__cplusplus (to detect the correct version of C++) are used to build your program. However, there is still an internal compiler error that is triggered when using snapshots.
+* Microsoft Visual C++ 2019 version 16.6 fixes it by  providing the options /Zc:preprocessor (to preprocess correctly the code) and  /Zc:__cplusplus (to detect the correct version of C++) are used to build your program. However, there is still an internal compiler error that is triggered when using snapshots (See https://developercommunity.visualstudio.com/content/problem/1112449/fatal-error-c1001-internal-compiler-error-compiler-1.html )
 * clang may produce a lot of warnings about unused 'static inline' functions. This behavior is considered as a [bug](https://bugs.llvm.org//show_bug.cgi?id=22712) by clang maintainers.
 
 stdatomic
