@@ -29,6 +29,7 @@ FLAT HMAP| NA | NA | NA | 92 ms | 808 ms | NA
 EMILIB | NA | NA | NA | 44 ms | 644 ms | NA
 HOPSCOTCHMAP | NA | NA | NA | 80 ms | 844 ms | NA
 RIGTORP HMAP | NA | NA | NA | 40 ms | 960 ms | NA
+CTL      | 592ms | **312 ms** | 1204 ms | 556 ms ? | NA | 1256 ms
 
 For theses results, the best one of 3 tries was kept:
 
@@ -73,7 +74,7 @@ Tommy DS       | 8a99599168ef7e56276ed3dbdeee40a27b039da7
 UTHASH         | 28334219b5327937cb05a593dc2d6ba622ce5bcb
 BOOST          | 1.62
 C Macro Collections | v0.23.1
-
+CTL            | b787374d672c97e173164fcb6068dced0e1a3619
 
 _Notes:_
 
@@ -87,7 +88,7 @@ _Notes:_
 * Glib uses its own memory allocator (gslice).
 * Tommy DS doesn't have a insert_or_replace function, as such, it is insert alone which is benched (two equal keys can both be appended in the dictionary), which is faster.
 * QLibC hash functions support only const char pointer as keys.
-
+* A result marked ? means that the computation of the benchmark was wrong, and so the bench time is unreliable.
 
 Code generation analysis:
 ---------------------------------
