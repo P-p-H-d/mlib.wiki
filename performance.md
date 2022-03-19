@@ -252,34 +252,33 @@ This benchmark is taken from [Bstring benchmark](http://bstring.sourceforge.net/
 
 This table show the number of operations per second on a core i5 4690K normalized with the STL:
 
-   Operations    |   GCC STL  |  CBString  |   LIBSRT    | M\*LIB | SDS  | RAPIDSTRING | GLIB
------------------|------------|------------|-------------|--------|------|-------------|-----
-empty constructor|100|13|9|**174**|10|**174**|5
-non-empty constructor|100|91|44|**108**|77|104|39
-small non-empty constructor|100|27|13|450|22|**451**|11
-char * assignment|100|76|41|**303**|58|216|47
-char extraction|**100**|81|30|81|93|81|93
-scan|100|166|226|399|**428**|NA|**428**
-concatenation|100|93|16|**273**|43|165|48
-replace|100|68|NA|**162**|6|22|NA
+   Operations    |   GCC STL  |  CBString  |   LIBSRT    | M\*LIB | SDS  | POTTERY
+-----------------|------------|------------|-------------|--------|------|---------
+empty constructor|100|21|12|175|13|19
+non-empty constructor|100|87|30|125|52|23
+small non-empty constructor|100|12|4|119|7|9
+char * assignment|100|85|46|264|57|52
+char extraction|100|100|31|88|100|87
+scan|100|184|259|425|467|476
+concatenation|100|95|18|282|44|8
+replace|100|72|NA|171|6|NA
 
 And the master benchmark which consists in creating 2000000 strings based on random integers, concatenating them into a single string and replacing 2 sub-strings in it:
 
    Library    |   Time 
 --------------|------------
-M\*LIB        | **0.368s**
-STL           | 0.452s
-BSTRLIB       | 0.628s
-SDS           | 9.77s
-RAPIDSTRING   | 10.276s
+STL           | **0.22s**
+M\*LIB        | 0.23s
+BSTRLIB       | 0.48s
+POTTERY       | 4.27s
+SDS           | 7.92s
 
 Notes: 
 
-* GCC 7.3, 
-* M\*LIB b00d6a96554fc13c118c69c7a657f46367801caf
+* GCC 10.2
+* M\*LIB 9fda06276c79075b36da6056bacdb7c287857966
 * Better String f0ff1e808102a42cdc7204a4bb6fe231a24c4546
-* LIBSRT d4840d7e0b4653baa95beff5c8ddd1b67a919d04
-* SDS 0bb446eb4035b329774e77cf1c2668e3448078c8
-* RAPIDSTRING 2a3ef51e29f37c6dbc62b46c8d39f058689d40c9
+* LIBSRT eee28e6dfc23f76c7b8f76f32ef68418619064be
+* SDS fb463145c9c245636feb28b5aac0fc897e16f67e
+* POTTERY 32378c84428625428a392d0e7b4c0d1c888552cb
 * The operations-benchmark may be unfair for non-inline libraries (like Better String µ/ LIBSRT / SDS) as operations on constants strings can be optimized very heavily with inline implementation (like STL & M\*LIB).
-* Master benchmark counter-performance of SDS & RAPIDSTRING is due to their replace function performance.
