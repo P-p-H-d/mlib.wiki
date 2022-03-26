@@ -267,8 +267,8 @@ And the master benchmark which consists in creating 2000000 strings based on ran
 
    Library    |   Time 
 --------------|------------
-M\*LIB        | **0.20s**
-STL           | 0.22s
+M\*LIB        | **0.09s**
+STL           | 0.21s
 BSTRLIB       | 0.48s
 POTTERY       | 4.27s
 SDS           | 7.92s
@@ -276,7 +276,7 @@ SDS           | 7.92s
 Notes: 
 
 * GCC 10.2
-* M\*LIB e613b5c6246aad3bc5331e0b007e66073e4e8e6d
+* M\*LIB e31a8dc407c3d63181218e693efa08955e1f8924
 * Better String f0ff1e808102a42cdc7204a4bb6fe231a24c4546
 * LIBSRT eee28e6dfc23f76c7b8f76f32ef68418619064be
 * SDS fb463145c9c245636feb28b5aac0fc897e16f67e
