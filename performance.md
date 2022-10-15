@@ -12,7 +12,7 @@ of all values within 5%.
 Type    |List|  Array   |Tree|  Dict S  |Dict B|        Sort
 ----------|----|----------|----|----------|------|------------
 M*LIB     | 572 ms | **312 ms** | **296 ms** | **32 ms** | 704 ms | 888 ms
-M*LIB+    | **148 ms** | 316 ms | 300 ms | 36 ms | **532 ms** | 884 ms
+M*LIB+    | **148 ms** | 316 ms | 300 ms | 36 ms | 532 ms | 884 ms
 STL    | 616 ms | 772 ms | 1228 ms | 424 ms | 1028 ms | **740 ms**
 QT    | 596 ms | 1172 ms | 1300 ms | 456 ms | 840 ms | 816 ms
 GLIB    | 592 ms | 1356 ms | 2056 ms | 424 ms | 728 ms | 1300 ms
@@ -27,6 +27,7 @@ CMC | NA | 872 ms | 1404 ms | 328 ms | NA | NA
 DENSE HMAP | NA | NA | NA | 48 ms | 804 ms | NA
 FLAT HMAP| NA | NA | NA | 92 ms | 808 ms | NA
 EMILIB | NA | NA | NA | 44 ms | 644 ms | NA
+EMHASH | NA | NA | NA | 36 ms | **521 ms** | NA
 HOPSCOTCHMAP | NA | NA | NA | 80 ms | 844 ms | NA
 RIGTORP HMAP | NA | NA | NA | 40 ms | 960 ms | NA
 CTL      | 592 ms | **312 ms** | 1204 ms | 460 ms | NA | 1256 ms
@@ -59,6 +60,7 @@ KLIB           | 928581a78413bed4efa956731b35b18a638f20f3
 CollectionsC   | 775447bfa379417382b2db8454f19039f4d3deb4
 ConcurrentQueue| 38e6a6f0185a98c3aaf2a95aa109ba041221d527
 Emilib         | 0d90f4c0cd44813f6898b417bf3f4ef574a5b136
+EMHASH         | 7e51e4cce5ae053c3e000466163aebd620e1004d
 Flast HMAP     | 2c4687431f978f02a3780e24b8b701d22aa32d9c
 Rigtorp HMAP   | 2f91f0cf97e9a5b6881a8cdf37bf5fbd470b3ee6
 Rigtorp MPMC Q | b74a9f06469ec268b82eca3b5fe28dd58f312d06
