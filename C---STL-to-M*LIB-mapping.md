@@ -29,6 +29,13 @@ weak_ptr      | NA         | One of the pointers that has requested temporary ac
 functional    | funcobj    | Function Object (functor) | 
 algorithm     | algo       | Different algorithms on containers |
 initializer_list | NA      | List at compile time for initialization | INIT\_WITH method can be used instead.
+flat_set | NA      | Set based on Sorted array.| Use B+TREE instead
+flat_map | NA      | Map based on Sorted array.| Use B+TREE instead
+flat_multiset | NA      | Multiset based on Sorted array.| Use B+TREE instead
+flat_multimap | NA      |  MultiMap based on Sorted array.| Use B+TREE instead
+basic_string_view | NA      | Aliasing of sub strings | 
+span | NA      | Aliasing of array | 
+mdspan | NA      | Multidimension Aliasing of array |
 
 STL           | M*LIB      | Description                                     | Comment
 --------------|------------|-------------------------------------------------|-----------
