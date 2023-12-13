@@ -34,7 +34,7 @@ CTL      | 592 ms | **312 ms** | 1204 ms | 460 ms | NA | 1256 ms
 STC      | 584 ms | 324 ms | 908 ms | 104 ms | 640 ms | 1304 ms
 POTTERY  | 572 ms | 1680 ms | 488 ms ? | 60 ms | 908 ms | 916 ms
 CC       | 542 ms | 720 ms | NA | 113 ms | 1336 ms | NA
-VERSTABLE | NA | NA | NA | 80 ms | NA | NA
+VERSTABLE | NA | NA | NA | 80 ms | 620 ms | NA
  
 For theses results, the best one of 3 tries was kept:
 
