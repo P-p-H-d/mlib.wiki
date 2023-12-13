@@ -34,7 +34,8 @@ CTL      | 592 ms | **312 ms** | 1204 ms | 460 ms | NA | 1256 ms
 STC      | 584 ms | 324 ms | 908 ms | 104 ms | 640 ms | 1304 ms
 POTTERY  | 572 ms | 1680 ms | 488 ms ? | 60 ms | 908 ms | 916 ms
 CC       | 542 ms | 720 ms | NA | 113 ms | 1336 ms | NA
-
+VERSTABLE | NA | NA | NA | 80 ms | NA | NA
+ 
 For theses results, the best one of 3 tries was kept:
 
 Type     |  Queue MPMC  
@@ -83,6 +84,7 @@ CTL            | b787374d672c97e173164fcb6068dced0e1a3619
 STC            | 9f1a51593ae7dd45db46f39ac18901ad175af18e
 POTTERY        | e6ac5f45feb6119521e1b79c65b2062d5ebbceb0
 CC             | 3cbef63a2608e82bdd8c1cde04a7ec62cbd69f7c
+VERSTABLE      | afbe27c7914aad2d936c3569128588799b3f0913
 
 _Notes:_
 
