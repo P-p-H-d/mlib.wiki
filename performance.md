@@ -27,7 +27,7 @@ CMC | NA | 872 ms | 1404 ms | 328 ms | NA | NA
 DENSE HMAP | NA | NA | NA | 48 ms | 804 ms | NA
 FLAT HMAP| NA | NA | NA | 92 ms | 808 ms | NA
 EMILIB | NA | NA | NA | 44 ms | 644 ms | NA
-EMHASH | NA | NA | NA | 36 ms | **521 ms** | NA
+EMHASH | NA | NA | NA | 36 ms | 521 ms | NA
 HOPSCOTCHMAP | NA | NA | NA | 80 ms | 844 ms | NA
 RIGTORP HMAP | NA | NA | NA | 40 ms | 960 ms | NA
 CTL      | 592 ms | **312 ms** | 1204 ms | 460 ms | NA | 1256 ms
@@ -35,7 +35,8 @@ STC      | 584 ms | 324 ms | 908 ms | 104 ms | 640 ms | 1304 ms
 POTTERY  | 572 ms | 1680 ms | 488 ms ? | 60 ms | 908 ms | 916 ms
 CC       | 542 ms | 720 ms | NA | 113 ms | 1336 ms | NA
 VERSTABLE | NA | NA | NA | 80 ms | 620 ms | NA
- 
+BOOST UNORDERED | NA | NA | NA | 38 ms | **426 ms** | NA
+
 For theses results, the best one of 3 tries was kept:
 
 Type     |  Queue MPMC  
@@ -78,7 +79,7 @@ Dense HMAP     | f93c0c69e959c1c77611d0ba8d107aa971338811
 SparsePP       | 5dc50f795b9783ce5778c03b6cad5d1c7d0d29ea
 Tommy DS       | 8a99599168ef7e56276ed3dbdeee40a27b039da7
 UTHASH         | 28334219b5327937cb05a593dc2d6ba622ce5bcb
-BOOST          | 1.62
+BOOST          | 1.84
 C Macro Collections | v0.23.1
 CTL            | b787374d672c97e173164fcb6068dced0e1a3619
 STC            | 9f1a51593ae7dd45db46f39ac18901ad175af18e
