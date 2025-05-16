@@ -40,8 +40,8 @@ mdspan | NA      | Multidimension Aliasing of array |
 STL           | M*LIB      | Description                                     | Comment
 --------------|------------|-------------------------------------------------|-----------
 NA?           | Bounded string | Bounded string
+NA?           | Bounded queue | Bounded queue
 NA            | dual push list | List with push operations at both end, but only one pop operation | Use STL list
-NA            | Stored Hash Dict    | Dict that avoids recomputing heavy hash | Use STL unordered_hash
 NA            | Open Addressing Dict    | Dict that is more cache friendly | Use STL unordered_hash
 NA            | Bounded LB Queue | Communication channel between thread as a queue | NA
 NA            | Bounded LB Stack | Communication channel between thread as a queue | NA
@@ -50,8 +50,6 @@ NA            | Bounded LF SPSC Queue | Communication channel between thread as 
 NA            | SPSC LF Snapshot | Communication channel between thread as a snapshot | NA
 NA            | SPMC LF Snapshot | Communication channel between thread as a snapshot | NA
 NA            | MPMC LF Snapshot |Communication channel between thread as a snapshot | NA
-NA            | Bounded shared resource | Shared Access to a limited pool of resources | NA
-NA            | Concurrent<> | Meta container to build thread safe container | NA
 
 Note: There is no Dualy (non intrusive) linked list due to the low interest of this container compared to others. In every scenario I know, it is better (memory consumption, performance and/or easy to use) to use another container than this one.
 
